@@ -100,7 +100,21 @@ export function EditionPreview({ edition, production = false }: { edition: Editi
     if (staticMode) return;
     const previousRestoration = history.scrollRestoration;
     history.scrollRestoration = "manual";
-    window.scrollTo({ top: 0, behavior: "instant" });
+    const sectionId = decodeURIComponent(location.hash.slice(1));
+    let arrivalFrame = 0;
+    let arrivalObserver: ResizeObserver | undefined;
+    let arrivalTimer: ReturnType<typeof setTimeout> | undefined;
+    if (sectionId && sectionId !== 'beranda') {
+      const arrive = () => {
+        cancelAnimationFrame(arrivalFrame);
+        arrivalFrame = requestAnimationFrame(() => navigateToSection(sectionId));
+      };
+      arrive();
+      // Pinned scenes can finish measuring after the route has mounted.
+      arrivalObserver = new ResizeObserver(arrive);
+      arrivalObserver.observe(document.body);
+      arrivalTimer = setTimeout(() => arrivalObserver?.disconnect(), 2000);
+    } else window.scrollTo({ top: 0, behavior: "instant" });
     const original = node.querySelector(".he-original-apply");
     if (!original) return;
     // Keep intro visibility in React state so changing the theme cannot erase it.
@@ -108,7 +122,7 @@ export function EditionPreview({ edition, production = false }: { edition: Editi
     const observer = new MutationObserver(sync);
     observer.observe(original, { attributes: true, attributeFilter: ["class"] });
     sync();
-    return () => { observer.disconnect(); history.scrollRestoration = previousRestoration; };
+    return () => { observer.disconnect(); arrivalObserver?.disconnect(); clearTimeout(arrivalTimer); cancelAnimationFrame(arrivalFrame); history.scrollRestoration = previousRestoration; };
   }, [production, staticMode]);
   const switchRendering = () => { if (staticMode) { setForceStatic(false); setForce3D(true); } else setForceStatic(true); };
   const Root = production ? "section" : "main";

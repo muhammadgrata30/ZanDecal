@@ -35,6 +35,11 @@ export function PerfectApplyHero({ typography, artwork, realistic = false, backd
   useLayoutEffect(() => {
     const element=root.current;
     if(!element)return;
+    // Section arrivals must never lock the page behind a fresh intro.
+    if(location.hash && location.hash !== '#beranda'){
+      element.dataset.skipRequested='true';
+      element.classList.add('opening','type-visible','settled');
+    }
     let release:undefined|(()=>void);
     const sync=()=>{
       const rect=element.getBoundingClientRect();

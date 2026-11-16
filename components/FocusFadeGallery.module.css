@@ -1,0 +1,40 @@
+.scene{position:relative;height:540svh;scroll-margin-top:88px;color:#17131e;font-family:var(--font-chivo),Arial,sans-serif}
+.stage{position:sticky;top:88px;height:calc(100svh - 88px);min-height:600px;overflow:hidden;background:#f5f3ef;isolation:isolate}
+.heading{position:absolute;left:5%;top:62px;width:34%;z-index:5;margin:0;font-family:var(--font-archivo),Arial,sans-serif;font-size:clamp(80px,10.2vw,165px);font-weight:900;line-height:.84;letter-spacing:-.045em;pointer-events:none}
+.heading span{display:block}
+.words{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;opacity:.065}
+.word{position:absolute;left:4%;bottom:125px;font:900 clamp(180px,26.5vw,430px)/.78 var(--font-archivo),Arial,sans-serif;letter-spacing:-.045em;white-space:nowrap}
+.word:last-child,.photo:last-child,.caption:last-child{opacity:0;visibility:hidden}
+.frame{position:absolute;inset:30px -4% 105px 21%;z-index:2;overflow:hidden;mix-blend-mode:multiply;mask-image:linear-gradient(to right,transparent,black 12%,black 92%,transparent);pointer-events:none}
+.photo{position:absolute;inset:0;background:transparent}
+.photo img{position:absolute;inset:0;margin:auto;display:block;width:100%;height:auto;max-height:100%;max-width:none;object-fit:contain;mix-blend-mode:multiply;mask-image:linear-gradient(to bottom,transparent,black 12%,black 80%,transparent);translate:var(--gallery-pointer-x,0px) var(--gallery-pointer-y,0px);transition:translate 1.2s cubic-bezier(.2,.7,.2,1)}
+.navigation{position:absolute;left:5%;top:53%;z-index:7;display:flex;flex-direction:column;gap:17px;align-items:flex-start}
+.navigation button{position:relative;background:none;border:0;color:inherit;font:600 16px var(--font-chivo),Arial,sans-serif;opacity:.45;padding:8px 0;cursor:pointer;transition:opacity .5s,translate .6s}
+.navigation button[aria-pressed=true]{opacity:1;translate:10px 0}
+.navigation button::before{content:'';position:absolute;left:-15px;top:50%;width:5px;height:5px;background:currentColor;border-radius:50%;opacity:0;transition:opacity .4s}
+.navigation button[aria-pressed=true]::before{opacity:1}
+.captions{position:absolute;left:5%;right:25%;bottom:55px;height:55px;z-index:6}
+.caption{position:absolute;inset:0;display:flex;align-items:center;margin:0;font:900 clamp(24px,3vw,44px)/1.1 var(--font-archivo),Arial,sans-serif;letter-spacing:-.025em}
+.archive{position:absolute;right:5%;bottom:58px;z-index:7;display:flex;align-items:center;gap:30px;min-height:50px;padding:17px 24px;background:#17131e;color:#fff;text-decoration:none;font:600 14px var(--font-chivo),Arial,sans-serif;transition:background .3s,translate .4s}
+.archive:hover{background:#30273c;translate:0 -3px}.archive svg{transition:transform .4s}.archive:hover svg{transform:translate(3px,-3px)}
+.navigation button:focus-visible,.archive:focus-visible{outline:2px solid currentColor;outline-offset:6px}
+@media(max-width:760px){
+ .scene{height:490svh}.stage{min-height:600px}
+ .heading{top:42px;left:5%;right:5%;width:auto;font-size:82px;max-width:350px;line-height:.84}
+ .frame{inset:145px -25% 165px -25%}
+ .word{font-size:38vw;left:3%;bottom:220px}
+ .navigation{top:auto;bottom:207px;left:5%;right:5%;flex-direction:row;gap:25px}
+ .navigation button{font-size:14px;padding:8px 0}.navigation button[aria-pressed=true]{translate:0 -2px}
+ .navigation button::before{left:0;top:auto;bottom:0;width:100%;height:2px;border-radius:0}
+ .captions{left:5%;right:5%;bottom:132px;height:55px}.caption{font-size:29px;max-width:350px}
+ .archive{left:5%;right:auto;bottom:50px;padding:15px 22px;font-size:13px;gap:35px}
+}
+@media(prefers-reduced-motion:reduce){
+ .scene{height:auto}.stage{position:relative;top:0;height:auto;min-height:0;padding:65px 5%;overflow:visible}
+ .heading{position:relative;inset:auto;width:auto;margin-bottom:35px;font-size:clamp(60px,8vw,120px)}
+ .words,.navigation{display:none}.frame{position:relative;inset:auto;mask-image:none}
+ .photo{position:relative;inset:auto;aspect-ratio:16/9}.photo img{translate:0 0;transition:none}
+ .photo:last-child,.caption:last-child{opacity:1;visibility:visible}
+ .captions{position:relative;inset:auto;height:auto;margin:25px 0}.caption{position:static;font-size:27px;margin:10px 0}
+ .archive{position:relative;inset:auto;width:fit-content}.archive,.archive svg{transition:none}
+}

@@ -33,8 +33,9 @@ export function GentleScroll() {
     const refresh = () => { void sync(); };
     const navigate=(event:Event)=>{
       if(!instance)return;
-      const top=(event as CustomEvent<{top:number}>).detail.top;
-      event.preventDefault();instance.scrollTo(top,{immediate:true,force:true});
+      const {top,duration}=(event as CustomEvent<{top:number;duration?:number}>).detail;
+      event.preventDefault();
+      instance.scrollTo(top,duration?{duration,lerp:0,easing:t=>1-Math.pow(1-t,4),force:true}:{immediate:true,force:true});
     };
     refresh();
     fine.addEventListener("change", refresh);
