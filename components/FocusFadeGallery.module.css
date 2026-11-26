@@ -1,5 +1,5 @@
-.scene{position:relative;height:540svh;scroll-margin-top:88px;color:#17131e;font-family:var(--font-chivo),Arial,sans-serif}
-.stage{position:sticky;top:88px;height:calc(100svh - 88px);min-height:600px;overflow:hidden;background:#f5f3ef;isolation:isolate}
+.scene{position:relative;height:540svh;scroll-margin-top:88px;color:var(--story-ink,#17131e);font-family:var(--font-chivo),Arial,sans-serif}
+.stage{position:sticky;top:88px;height:calc(100svh - 88px);min-height:600px;overflow:hidden;background:var(--story-background,#f5f3ef);isolation:isolate}
 .heading{position:absolute;left:5%;top:62px;width:34%;z-index:5;margin:0;font-family:var(--font-archivo),Arial,sans-serif;font-size:clamp(80px,10.2vw,165px);font-weight:900;line-height:.84;letter-spacing:-.045em;pointer-events:none}
 .heading span{display:block}
 .words{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;opacity:.065}
@@ -15,8 +15,10 @@
 .navigation button[aria-pressed=true]::before{opacity:1}
 .captions{position:absolute;left:5%;right:25%;bottom:55px;height:55px;z-index:6}
 .caption{position:absolute;inset:0;display:flex;align-items:center;margin:0;font:900 clamp(24px,3vw,44px)/1.1 var(--font-archivo),Arial,sans-serif;letter-spacing:-.025em}
-.archive{position:absolute;right:5%;bottom:58px;z-index:7;display:flex;align-items:center;gap:30px;min-height:50px;padding:17px 24px;background:#17131e;color:#fff;text-decoration:none;font:600 14px var(--font-chivo),Arial,sans-serif;transition:background .3s,translate .4s}
-.archive:hover{background:#30273c;translate:0 -3px}.archive svg{transition:transform .4s}.archive:hover svg{transform:translate(3px,-3px)}
+.archive{position:absolute;right:5%;bottom:58px;z-index:7;display:flex;align-items:center;gap:30px;min-height:50px;padding:17px 24px;background:var(--story-ink,#17131e);color:var(--story-background,#fff);text-decoration:none;font:600 14px var(--font-chivo),Arial,sans-serif;transition:background .3s,color .3s,translate .4s}
+.archive:hover{background:#a18cd1;color:#17131e;translate:0 -3px}.archive svg{transition:transform .4s}.archive:hover svg{transform:translate(3px,-3px)}
+:global(html.dark) .frame{mix-blend-mode:normal}
+:global(html.dark) .photo img{mix-blend-mode:normal}
 .navigation button:focus-visible,.archive:focus-visible{outline:2px solid currentColor;outline-offset:6px}
 @media(max-width:760px){
  .scene{height:490svh}.stage{min-height:600px}

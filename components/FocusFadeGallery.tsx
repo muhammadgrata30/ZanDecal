@@ -3,15 +3,18 @@
 import { useEffect, useRef, useState, type PointerEvent } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { ArchiveLink } from "./ArchiveLink";
+import { useTheme } from "./ThemeContext";
 import styles from "./FocusFadeGallery.module.css";
 
 const characters = [
-  { name: "Bugatti Chiron", label: "Bugatti Chiron", brand: "BUGATTI", image: "/images/character-gallery/bugatti-white-blue.jpg", width: 1920, height: 1080 },
-  { name: "Ducati Desmosedici GP26", label: "Ducati MotoGP", brand: "DUCATI", image: "/images/character-gallery/ducati-gp26-white-studio-ai.webp", width: 1672, height: 941 },
+  { name: "Bugatti Chiron", label: "Bugatti Chiron", brand: "BUGATTI", image: "/images/character-gallery/bugatti-white-blue.jpg", darkImage: "/images/character-gallery/bugatti-dark-studio.jpg", width: 1920, height: 1080 },
+  { name: "Ducati Desmosedici GP26", label: "Ducati MotoGP", brand: "DUCATI", image: "/images/character-gallery/ducati-gp26-white-studio-ai.webp", darkImage: "/images/character-gallery/ducati-gp26-dark-studio.jpg", width: 1672, height: 941 },
 ] as const;
 
 /** Selected Gallery Rail composition with a reversible Focus Fade transition. */
 export function FocusFadeGallery() {
+  const { theme } = useTheme();
+  const isDark = theme === "dark";
   const root = useRef<HTMLElement>(null);
   const jump = useRef<((index: number) => void) | null>(null);
   const pointerFrame = useRef(0);
@@ -28,7 +31,6 @@ export function FocusFadeGallery() {
       gsap.registerPlugin(ScrollTrigger);
       const media = gsap.matchMedia(section!);
       media.add("(prefers-reduced-motion: no-preference)", () => {
-        const stage = section!.querySelector<HTMLElement>("[data-gallery-stage]")!;
         const photos = [...section!.querySelectorAll<HTMLElement>("[data-gallery-photo]")];
         const words = [...section!.querySelectorAll<HTMLElement>("[data-gallery-word]")];
         const captions = [...section!.querySelectorAll<HTMLElement>("[data-gallery-caption]")];
@@ -48,7 +50,6 @@ export function FocusFadeGallery() {
         } });
         timeline
           .fromTo(heading, { y: 0, x: 0 }, { y: -25, x: -8, duration: 3.5, ease: "none" }, 0)
-          .to(stage, { backgroundColor: "#8FD3F4", duration: 1.65, ease: "power2.inOut" }, 1.3)
           .to(photos[0], { autoAlpha: 0, scale: 1.14, y: -20, duration: 1.15, ease: "power2.inOut" }, 1.2)
           .to(photos[1], { autoAlpha: 1, scale: 1, y: 0, duration: 1.55, ease: "power2.out" }, 1.55)
           .to(words[0], { autoAlpha: 0, xPercent: -25, duration: 1.55, ease: "power2.inOut" }, 1.25)
@@ -100,7 +101,7 @@ export function FocusFadeGallery() {
       <div className={styles.frame}>{characters.map((character, index) => <div key={character.brand} id={`gallery-character-${index}`} className={styles.photo} data-gallery-photo>
         {/* Local studio imagery is blended with the section, without an image card. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={character.image} alt={`${character.name}, visual studi karakter`} width={character.width} height={character.height} loading="lazy" decoding="async"/>
+        <img src={isDark ? character.darkImage : character.image} alt={`${character.name}, visual studi karakter`} width={character.width} height={character.height} loading="lazy" decoding="async"/>
       </div>)}</div>
       <div className={styles.captions}>{characters.map((character, index) => <p key={character.brand} className={styles.caption} data-gallery-caption aria-hidden={active !== index}>{character.name}</p>)}</div>
       <ArchiveLink className={styles.archive}>Lihat Arsip <ArrowUpRight size={18} aria-hidden="true"/></ArchiveLink>

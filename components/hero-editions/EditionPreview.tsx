@@ -130,7 +130,7 @@ export function EditionPreview({ edition, production = false }: { edition: Editi
     <div className="he-art" aria-hidden="true">
       {(edition.id === 1 || edition.id === 3) && <Contours id={edition.id} />}
       {edition.id === 1 && <><div className="he-outline-sign">ZAN</div><div className="he-blueprint-edge" /></>}
-      {edition.id === 2 && <><Image className="he-lacquer-photo" src="/design-preview/hero-editions/lacquer.webp" alt="" fill sizes="100vw" loading="eager" unoptimized /><div className="he-light-blade he-light-blade-one" /><div className="he-light-blade he-light-blade-two" /><div className="he-night-word">SURFACE.</div></>}
+      {edition.id === 2 && <><Image className="he-lacquer-photo" src="/images/hero-wallpapers/wp-1-iridescent-carbon.jpg" alt="" fill sizes="100vw" loading="eager" unoptimized /><div className="he-light-blade he-light-blade-one" /><div className="he-light-blade he-light-blade-two" /><div className="he-night-word">SURFACE.</div></>}
       {edition.id === 3 && <><div className="he-proof-block" /><div className="he-proof-strip"><span>ZAN DECAL — CUT DIFFERENT — ZAN DECAL — CUT DIFFERENT —</span></div><div className="he-proof-registration"><i /><i /><i /><i /></div></>}
       {edition.id === 4 && <><div className="he-roll-photo"><Image src="/design-preview/hero-editions/rolls.webp" alt="" fill sizes="(max-width:760px) 100vw, 65vw" unoptimized /></div><div className="he-soft-line" /><span className="he-material-word">Material matters.</span></>}
       {edition.id === 5 && <><div className="he-bureau-field"><Image src="/design-preview/hero-editions/wordmark.webp" alt="" fill sizes="70vw" unoptimized /></div><div className="he-bureau-tracks" /><div className="he-bureau-cut" /></>}
