@@ -1,0 +1,26 @@
+[
+  {
+    "mobile": false,
+    "light": {
+      "opacity": 0.3,
+      "mixBlendMode": "multiply"
+    },
+    "pressure": 0.696,
+    "calls": 5,
+    "triangles": 1956,
+    "cap": 30,
+    "errors": []
+  },
+  {
+    "mobile": true,
+    "light": {
+      "opacity": 0.34,
+      "mixBlendMode": "multiply"
+    },
+    "pressure": 0.713,
+    "calls": 5,
+    "triangles": 1956,
+    "cap": 30,
+    "errors": []
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "width": 1440,
+    "errors": [],
+    "materialTop": 0,
+    "consultationTop": 87.75
+  },
+  {
+    "width": 390,
+    "errors": [],
+    "materialTop": 0,
+    "consultationTop": 76.40625
+  },
+  {
+    "width": 320,
+    "errors": [],
+    "materialTop": 0.03125,
+    "consultationTop": 75.78125
+  },
+  {
+    "animated": true,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "introCompleted": true
+  }
+]

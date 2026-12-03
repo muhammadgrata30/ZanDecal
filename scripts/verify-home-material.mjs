@@ -21,9 +21,10 @@ assert.ok(!section.includes("<canvas"), "Material section uses no WebGL canvas")
 for (const finish of ["Gloss", "Satin", "Matte"]) assert.ok(section.includes(`>${finish}</button>`), "All finishes remain selectable");
 assert.ok(section.includes("Jeda animasi decal"), "Wind motion can be paused");
 assert.equal((section.match(/aria-controls="material-specification"/g) || []).length, content.materials.length, "Every published material controls the same direct specification region");
+assert.equal((section.match(/data-material-step=/g) || []).length, content.materials.length, "Every published material has a scroll step");
 const escape = value => value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&#x27;");
 for (const color of content.colors) assert.ok(section.includes(`aria-label="${escape(color.name)}"`), "Admin colors remain selectable");
-assert.ok(html.includes('class="perfect-apply"') && html.includes('id="3d-studio"'), "Current 3D hero and separate interactive studio remain present");
+assert.ok(/class="perfect-apply(?:\s|")/.test(html) && html.includes('id="3d-studio"'), "Current 3D hero and separate interactive studio remain present");
 assert.ok(html.includes('id="konsultasi"'));
 assert.ok(html.includes('id="galeri"'));
 console.log("Homepage integration passed: accessible 2D decal with wind and pause, three finishes, full admin palette, unique anchors, direct material specifications and retained hero/studio/gallery/consultation.");

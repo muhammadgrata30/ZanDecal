@@ -1,0 +1,1145 @@
+[browser] THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision (components/experience/perfect-apply/environment.js:36:16)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[browser] THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision (components/experience/perfect-apply/environment.js:36:16)
+⨯ ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+  [90m 9 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m10 |[0m [36mimport[0m { lapisHeadlines, lapisVisuals } [36mfrom[0m [32m"./lapis-options"[0m;
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [32m"./type-study.css"[0m;
+  [90m   |[0m                         [31m[1m^[0m
+[31m[1m>[0m [90m12 |[0m [36mimport[0m [32m"./lapis.css"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m
+  [90m14 |[0m [36mexport[0m [36mconst[0m metadata: [33mMetadata[0m = {
+  [90m15 |[0m   title: [32m"Empat Cara, Satu Karakter | Zan Decal"[0m,
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+  [90m 9 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m10 |[0m [36mimport[0m { lapisHeadlines, lapisVisuals } [36mfrom[0m [32m"./lapis-options"[0m;
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [32m"./type-study.css"[0m;
+  [90m   |[0m                         [31m[1m^[0m
+[31m[1m>[0m [90m12 |[0m [36mimport[0m [32m"./lapis.css"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m
+  [90m14 |[0m [36mexport[0m [36mconst[0m metadata: [33mMetadata[0m = {
+  [90m15 |[0m   title: [32m"Empat Cara, Satu Karakter | Zan Decal"[0m,
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[browser] ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+   9 | import { TypeStudy } from "./type-study";
+  10 | import { lapisHeadlines, lapisVisuals } from "./lapis-options";
+> 11 | import "./type-study.css";
+     |                         ^
+> 12 | import "./lapis.css";
+     | ^^^^^^^^^^^^^^^^^^
+  13 |
+  14 | export const metadata: Metadata = {
+  15 |   title: "Empat Cara, Satu Karakter | Zan Decal",
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+   9 | import { TypeStudy } from "./type-study";
+  10 | import { lapisHeadlines, lapisVisuals } from "./lapis-options";
+> 11 | import "./type-study.css";
+     |                         ^
+> 12 | import "./lapis.css";
+     | ^^^^^^^^^^^^^^^^^^
+  13 |
+  14 | export const metadata: Metadata = {
+  15 |   title: "Empat Cara, Satu Karakter | Zan Decal",
+
+https://nextjs.org/docs/messages/module-not-found 
+⨯ ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+  [90m 9 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m10 |[0m [36mimport[0m { lapisHeadlines, lapisVisuals } [36mfrom[0m [32m"./lapis-options"[0m;
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [32m"./type-study.css"[0m;
+  [90m   |[0m                         [31m[1m^[0m
+[31m[1m>[0m [90m12 |[0m [36mimport[0m [32m"./lapis.css"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m
+  [90m14 |[0m [36mexport[0m [36mconst[0m metadata: [33mMetadata[0m = {
+  [90m15 |[0m   title: [32m"Empat Cara, Satu Karakter | Zan Decal"[0m,
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+  [90m 9 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m10 |[0m [36mimport[0m { lapisHeadlines, lapisVisuals } [36mfrom[0m [32m"./lapis-options"[0m;
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [32m"./type-study.css"[0m;
+  [90m   |[0m                         [31m[1m^[0m
+[31m[1m>[0m [90m12 |[0m [36mimport[0m [32m"./lapis.css"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m
+  [90m14 |[0m [36mexport[0m [36mconst[0m metadata: [33mMetadata[0m = {
+  [90m15 |[0m   title: [32m"Empat Cara, Satu Karakter | Zan Decal"[0m,
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[browser] ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+   9 | import { TypeStudy } from "./type-study";
+  10 | import { lapisHeadlines, lapisVisuals } from "./lapis-options";
+> 11 | import "./type-study.css";
+     |                         ^
+> 12 | import "./lapis.css";
+     | ^^^^^^^^^^^^^^^^^^
+  13 |
+  14 | export const metadata: Metadata = {
+  15 |   title: "Empat Cara, Satu Karakter | Zan Decal",
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] The final argument passed to useEffect changed size between renders. The order and size of this array must remain constant.
+
+Previous: [lapis]
+Incoming: [lapis, roll, stamp, false] 
+    at TypeStudy (app/character-type/[[...edition]]/type-study.tsx:32:12)
+    at Set.forEach (<anonymous>)
+  30 |   const cover = headline ?? "stamp";
+  31 |
+> 32 |   useEffect(() => {
+     |            ^
+  33 |     const section = root.current;
+  34 |     if (!section) return;
+  35 |     let disposed = false; (app/character-type/[[...edition]]/type-study.tsx:32:12)
+[browser] The final argument passed to useEffect changed size between renders. The order and size of this array must remain constant.
+
+Previous: [lapis, layers, echo, true, fold]
+Incoming: [lapis, layers, echo, true, fold, true] 
+    at TypeStudy (app/character-type/[[...edition]]/type-study.tsx:48:12)
+    at Set.forEach (<anonymous>)
+  46 |   const visualOption = lapisVisuals.find(({ id }) => id === model);
+  47 |
+> 48 |   useEffect(() => {
+     |            ^
+  49 |     const section = root.current;
+  50 |     if (!section) return;
+  51 |     let disposed = false; (app/character-type/[[...edition]]/type-study.tsx:48:12)
+[browser] The final argument passed to useEffect changed size between renders. The order and size of this array must remain constant.
+
+Previous: [lapis, roll, echo, true, fold, true]
+Incoming: [lapis, [object Object],[object Object],[object Object],[object Object], echo, true, fold, true, false, false, carbon] 
+    at TypeStudy (app/character-type/[[...edition]]/type-study.tsx:62:12)
+    at Set.forEach (<anonymous>)
+  60 |   const wordFold = motion === "fan-fold" || motion === "cascade-fold";
+  61 |
+> 62 |   useEffect(() => {
+     |            ^
+  63 |     const section = root.current;
+  64 |     if (!section) return;
+  65 |     let disposed = false; (app/character-type/[[...edition]]/type-study.tsx:62:12)
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+  [90m 9 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m10 |[0m [36mimport[0m { lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns...
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [32m"./type-study.css"[0m;
+  [90m   |[0m                         [31m[1m^[0m
+[31m[1m>[0m [90m12 |[0m [36mimport[0m [32m"./lapis.css"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m
+  [90m14 |[0m [36mexport[0m [36mconst[0m metadata: [33mMetadata[0m = {
+  [90m15 |[0m   title: [32m"Empat Cara, Satu Karakter | Zan Decal"[0m,
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:8:64
+Error: Module not found: Can't resolve './type-study'
+  [90m 6 |[0m ...{ [33mWorkflowSection[0m } [36mfrom[0m [32m"../../../components/WorkflowSection"[0m;
+  [90m 7 |[0m ...{ [33mConsultationSection[0m } [36mfrom[0m [32m"../../../components/ConsultationSection"[0m;
+[31m[1m>[0m [90m 8 |[0m ...{ [33mMotionObserver[0m } [36mfrom[0m [32m"../../../components/ScrollStage"[0m;
+  [90m   |[0m                                                            [31m[1m^[0m
+[31m[1m>[0m [90m 9 |[0m ...{ [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m ...{ lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns, se...
+  [90m11 |[0m ...[32m"./type-study.css"[0m;
+  [90m12 |[0m ...[32m"./lapis.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:8:64
+Error: Module not found: Can't resolve './type-study'
+  [90m 6 |[0m ...{ [33mWorkflowSection[0m } [36mfrom[0m [32m"../../../components/WorkflowSection"[0m;
+  [90m 7 |[0m ...{ [33mConsultationSection[0m } [36mfrom[0m [32m"../../../components/ConsultationSection"[0m;
+[31m[1m>[0m [90m 8 |[0m ...{ [33mMotionObserver[0m } [36mfrom[0m [32m"../../../components/ScrollStage"[0m;
+  [90m   |[0m                                                            [31m[1m^[0m
+[31m[1m>[0m [90m 9 |[0m ...{ [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m ...{ lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns, se...
+  [90m11 |[0m ...[32m"./type-study.css"[0m;
+  [90m12 |[0m ...[32m"./lapis.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:10:141
+Error: Module not found: Can't resolve './type-study.css'
+  [90m 8 |[0m ...[32m../components/ScrollStage"[0m;
+  [90m 9 |[0m ...[32my"[0m;
+[31m[1m>[0m [90m10 |[0m ...apisInks, lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"...[0m
+  [90m   |[0m                                                                                                          [31m[1m[0m
+[31m[1m>[0m [90m11 |[0m ...
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+  [90m14 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+  [90m 9 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m10 |[0m [36mimport[0m { lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns...
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [32m"./type-study.css"[0m;
+  [90m   |[0m                         [31m[1m^[0m
+[31m[1m>[0m [90m12 |[0m [36mimport[0m [32m"./lapis.css"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m
+  [90m14 |[0m [36mexport[0m [36mconst[0m metadata: [33mMetadata[0m = {
+  [90m15 |[0m   title: [32m"Empat Cara, Satu Karakter | Zan Decal"[0m,
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:8:64
+Error: Module not found: Can't resolve './type-study'
+  [90m 6 |[0m ...{ [33mWorkflowSection[0m } [36mfrom[0m [32m"../../../components/WorkflowSection"[0m;
+  [90m 7 |[0m ...{ [33mConsultationSection[0m } [36mfrom[0m [32m"../../../components/ConsultationSection"[0m;
+[31m[1m>[0m [90m 8 |[0m ...{ [33mMotionObserver[0m } [36mfrom[0m [32m"../../../components/ScrollStage"[0m;
+  [90m   |[0m                                                            [31m[1m^[0m
+[31m[1m>[0m [90m 9 |[0m ...{ [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m ...{ lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns, se...
+  [90m11 |[0m ...[32m"./type-study.css"[0m;
+  [90m12 |[0m ...[32m"./lapis.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:8:64
+Error: Module not found: Can't resolve './type-study'
+  [90m 6 |[0m ...{ [33mWorkflowSection[0m } [36mfrom[0m [32m"../../../components/WorkflowSection"[0m;
+  [90m 7 |[0m ...{ [33mConsultationSection[0m } [36mfrom[0m [32m"../../../components/ConsultationSection"[0m;
+[31m[1m>[0m [90m 8 |[0m ...{ [33mMotionObserver[0m } [36mfrom[0m [32m"../../../components/ScrollStage"[0m;
+  [90m   |[0m                                                            [31m[1m^[0m
+[31m[1m>[0m [90m 9 |[0m ...{ [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m ...{ lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns, se...
+  [90m11 |[0m ...[32m"./type-study.css"[0m;
+  [90m12 |[0m ...[32m"./lapis.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:10:141
+Error: Module not found: Can't resolve './type-study.css'
+  [90m 8 |[0m ...[32m../components/ScrollStage"[0m;
+  [90m 9 |[0m ...[32my"[0m;
+[31m[1m>[0m [90m10 |[0m ...apisInks, lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"...[0m
+  [90m   |[0m                                                                                                          [31m[1m[0m
+[31m[1m>[0m [90m11 |[0m ...
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+  [90m14 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+  [90m 7 |[0m ...[32mcomponents/ConsultationSection"[0m;
+  [90m 8 |[0m ...[32mnents/ScrollStage"[0m;
+[31m[1m>[0m [90m 9 |[0m ...
+  [90m   |[0m    [31m[1m^[0m
+[31m[1m>[0m [90m10 |[0m ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"./lapis-...[0m
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m11 |[0m ...
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+  [90m 9 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m10 |[0m [36mimport[0m { lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns...
+[31m[1m>[0m [90m11 |[0m [36mimport[0m [32m"./type-study.css"[0m;
+  [90m   |[0m                         [31m[1m^[0m
+[31m[1m>[0m [90m12 |[0m [36mimport[0m [32m"./lapis.css"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^[0m
+  [90m13 |[0m
+  [90m14 |[0m [36mexport[0m [36mconst[0m metadata: [33mMetadata[0m = {
+  [90m15 |[0m   title: [32m"Empat Cara, Satu Karakter | Zan Decal"[0m,
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:8:64
+Error: Module not found: Can't resolve './type-study'
+  [90m 6 |[0m ...{ [33mWorkflowSection[0m } [36mfrom[0m [32m"../../../components/WorkflowSection"[0m;
+  [90m 7 |[0m ...{ [33mConsultationSection[0m } [36mfrom[0m [32m"../../../components/ConsultationSection"[0m;
+[31m[1m>[0m [90m 8 |[0m ...{ [33mMotionObserver[0m } [36mfrom[0m [32m"../../../components/ScrollStage"[0m;
+  [90m   |[0m                                                            [31m[1m^[0m
+[31m[1m>[0m [90m 9 |[0m ...{ [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m ...{ lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns, se...
+  [90m11 |[0m ...[32m"./type-study.css"[0m;
+  [90m12 |[0m ...[32m"./lapis.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:8:64
+Error: Module not found: Can't resolve './type-study'
+  [90m 6 |[0m ...{ [33mWorkflowSection[0m } [36mfrom[0m [32m"../../../components/WorkflowSection"[0m;
+  [90m 7 |[0m ...{ [33mConsultationSection[0m } [36mfrom[0m [32m"../../../components/ConsultationSection"[0m;
+[31m[1m>[0m [90m 8 |[0m ...{ [33mMotionObserver[0m } [36mfrom[0m [32m"../../../components/ScrollStage"[0m;
+  [90m   |[0m                                                            [31m[1m^[0m
+[31m[1m>[0m [90m 9 |[0m ...{ [33mTypeStudy[0m } [36mfrom[0m [32m"./type-study"[0m;
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m ...{ lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns, se...
+  [90m11 |[0m ...[32m"./type-study.css"[0m;
+  [90m12 |[0m ...[32m"./lapis.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/character-type/[[...edition]]/page.tsx:10:141
+Error: Module not found: Can't resolve './type-study.css'
+  [90m 8 |[0m ...[32m../components/ScrollStage"[0m;
+  [90m 9 |[0m ...[32my"[0m;
+[31m[1m>[0m [90m10 |[0m ...apisInks, lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } [36mfrom[0m [32m"...[0m
+  [90m   |[0m                                                                                                          [31m[1m[0m
+[31m[1m>[0m [90m11 |[0m ...
+  [90m   |[0m    [31m[1m^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m12 |[0m ...
+  [90m13 |[0m ...
+  [90m14 |[0m ...
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[browser] ./app/character-type/[[...edition]]/page.tsx:9:40
+Error: Module not found: Can't resolve './lapis-options'
+   7 | ...components/ConsultationSection";
+   8 | ...nents/ScrollStage";
+>  9 | ...
+     |    ^
+> 10 | ..., lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } from "./lapis-...
+     |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  11 | ...
+  12 | ...
+  13 | ...
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./app/character-type/[[...edition]]/page.tsx:11:25
+Error: Module not found: Can't resolve './lapis.css'
+   9 | import { TypeStudy } from "./type-study";
+  10 | import { lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns...
+> 11 | import "./type-study.css";
+     |                         ^
+> 12 | import "./lapis.css";
+     | ^^^^^^^^^^^^^^^^^^
+  13 |
+  14 | export const metadata: Metadata = {
+  15 |   title: "Empat Cara, Satu Karakter | Zan Decal",
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./app/character-type/[[...edition]]/page.tsx:8:64
+Error: Module not found: Can't resolve './type-study'
+   6 | ...{ WorkflowSection } from "../../../components/WorkflowSection";
+   7 | ...{ ConsultationSection } from "../../../components/ConsultationSection";
+>  8 | ...{ MotionObserver } from "../../../components/ScrollStage";
+     |                                                            ^
+>  9 | ...{ TypeStudy } from "./type-study";
+     |    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  10 | ...{ lapisFolds, lapisHeadlines, lapisInks, lapisMotions, lapisVisuals, serviceDesigns, se...
+  11 | ..."./type-study.css";
+  12 | ..."./lapis.css";
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] ./app/character-type/[[...edition]]/page.tsx:10:141
+Error: Module not found: Can't resolve './type-study.css'
+   8 | ...../components/ScrollStage";
+   9 | ...y";
+> 10 | ...apisInks, lapisMotions, lapisVisuals, serviceDesigns, serviceKeys, studioFolds } from "...
+     |                                                                                                          
+> 11 | ...
+     |    ^^^^^^^^^^^^^^^^^^^^^^^
+  12 | ...
+  13 | ...
+  14 | ...
+
+https://nextjs.org/docs/messages/module-not-found 
+[browser] THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision (components/experience/perfect-apply/environment.js:36:16)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[browser] THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision (components/experience/perfect-apply/environment.js:36:16)
+[browser] THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision (components/experience/perfect-apply/environment.js:36:16)
+⨯ ./app/material-transition/page.tsx:9:1
+Error: Module not found: Can't resolve './continuity-handoff'
+  [90m 7 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"../../components/sticker-services/type-study"[0m;
+  [90m 8 |[0m [36mimport[0m { [33mMaterialHandoff[0m } [36mfrom[0m [32m"./material-handoff"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { [33mContinuityHandoff[0m, continuityOptions } [36mfrom[0m [32m"./continuity-handoff"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [32m"../home-material.css"[0m;
+  [90m11 |[0m [36mimport[0m [32m"../../components/sticker-services/type-study.css"[0m;
+  [90m12 |[0m [36mimport[0m [32m"./preview.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/material-transition/page.tsx:9:1
+Error: Module not found: Can't resolve './continuity-handoff'
+  [90m 7 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"../../components/sticker-services/type-study"[0m;
+  [90m 8 |[0m [36mimport[0m { [33mMaterialHandoff[0m } [36mfrom[0m [32m"./material-handoff"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { [33mContinuityHandoff[0m, continuityOptions } [36mfrom[0m [32m"./continuity-handoff"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [32m"../home-material.css"[0m;
+  [90m11 |[0m [36mimport[0m [32m"../../components/sticker-services/type-study.css"[0m;
+  [90m12 |[0m [36mimport[0m [32m"./preview.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/material-transition/page.tsx:9:1
+Error: Module not found: Can't resolve './continuity-handoff'
+  [90m 7 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"../../components/sticker-services/type-study"[0m;
+  [90m 8 |[0m [36mimport[0m { [33mMaterialHandoff[0m } [36mfrom[0m [32m"./material-handoff"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { [33mContinuityHandoff[0m, continuityOptions } [36mfrom[0m [32m"./continuity-handoff"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [32m"../home-material.css"[0m;
+  [90m11 |[0m [36mimport[0m [32m"../../components/sticker-services/type-study.css"[0m;
+  [90m12 |[0m [36mimport[0m [32m"./preview.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/material-transition/page.tsx:9:1
+Error: Module not found: Can't resolve './continuity-handoff'
+  [90m 7 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"../../components/sticker-services/type-study"[0m;
+  [90m 8 |[0m [36mimport[0m { [33mMaterialHandoff[0m } [36mfrom[0m [32m"./material-handoff"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { [33mContinuityHandoff[0m, continuityOptions } [36mfrom[0m [32m"./continuity-handoff"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [32m"../home-material.css"[0m;
+  [90m11 |[0m [36mimport[0m [32m"../../components/sticker-services/type-study.css"[0m;
+  [90m12 |[0m [36mimport[0m [32m"./preview.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/material-transition/page.tsx:9:1
+Error: Module not found: Can't resolve './continuity-handoff'
+  [90m 7 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"../../components/sticker-services/type-study"[0m;
+  [90m 8 |[0m [36mimport[0m { [33mMaterialHandoff[0m } [36mfrom[0m [32m"./material-handoff"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { [33mContinuityHandoff[0m, continuityOptions } [36mfrom[0m [32m"./continuity-handoff"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [32m"../home-material.css"[0m;
+  [90m11 |[0m [36mimport[0m [32m"../../components/sticker-services/type-study.css"[0m;
+  [90m12 |[0m [36mimport[0m [32m"./preview.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/material-transition/page.tsx:9:1
+Error: Module not found: Can't resolve './continuity-handoff'
+  [90m 7 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"../../components/sticker-services/type-study"[0m;
+  [90m 8 |[0m [36mimport[0m { [33mMaterialHandoff[0m } [36mfrom[0m [32m"./material-handoff"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { [33mContinuityHandoff[0m, continuityOptions } [36mfrom[0m [32m"./continuity-handoff"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [32m"../home-material.css"[0m;
+  [90m11 |[0m [36mimport[0m [32m"../../components/sticker-services/type-study.css"[0m;
+  [90m12 |[0m [36mimport[0m [32m"./preview.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/material-transition/page.tsx:9:1
+Error: Module not found: Can't resolve './continuity-handoff'
+  [90m 7 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"../../components/sticker-services/type-study"[0m;
+  [90m 8 |[0m [36mimport[0m { [33mMaterialHandoff[0m } [36mfrom[0m [32m"./material-handoff"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { [33mContinuityHandoff[0m, continuityOptions } [36mfrom[0m [32m"./continuity-handoff"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [32m"../home-material.css"[0m;
+  [90m11 |[0m [36mimport[0m [32m"../../components/sticker-services/type-study.css"[0m;
+  [90m12 |[0m [36mimport[0m [32m"./preview.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./app/material-transition/page.tsx:9:1
+Error: Module not found: Can't resolve './continuity-handoff'
+  [90m 7 |[0m [36mimport[0m { [33mTypeStudy[0m } [36mfrom[0m [32m"../../components/sticker-services/type-study"[0m;
+  [90m 8 |[0m [36mimport[0m { [33mMaterialHandoff[0m } [36mfrom[0m [32m"./material-handoff"[0m;
+[31m[1m>[0m [90m 9 |[0m [36mimport[0m { [33mContinuityHandoff[0m, continuityOptions } [36mfrom[0m [32m"./continuity-handoff"[0m;
+  [90m   |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m10 |[0m [36mimport[0m [32m"../home-material.css"[0m;
+  [90m11 |[0m [36mimport[0m [32m"../../components/sticker-services/type-study.css"[0m;
+  [90m12 |[0m [36mimport[0m [32m"./preview.css"[0m;
+
+
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ TypeError: {imported module ./app/material-transition/continuity-handoff.tsx}.continuityOptions.find is not a function
+    at Page (app\material-transition\page.tsx:32:40)
+  30 |   const { effect = "tension" } = await searchParams;
+  31 |   const previous = options.find(([id]) => id === effect);
+> 32 |   const continuous = continuityOptions.find(([id]) => id === effect);
+     |                                        ^
+  33 |   if (!previous && !continuous) notFound();
+  34 |   const group = continuous ? continuityOptions : options;
+  35 | {
+  digest: '705082655'
+}
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[browser] THREE.WebGLProgram: Program Info Log: (210,91-147): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision
+(209,41-69): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision
+(210,92-120): warning X4122: sum of 1 and -1.66644e-018 cannot be represented accurately in double precision (components/experience/perfect-apply/environment.js:36:16)
+[browser] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+      <LoadingBoundary name="panggung/" loading={null}>
+        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/character..." tree={[...]} params={{edition:[...]}} renderTree={{...}} ...>
+                <SegmentViewNode type="page" pagePath="character-...">
+                  <SegmentTrieNode>
+                  <Page>
+                    <main className="atelier-si...">
+                      <MotionObserver>
+                      <nav>
+                      <CustomStickerSection>
+                      <PortfolioHandoff>
+                      <ConsultationSection>
+                        <section ref={{current:null}} id="konsultasi" className="Consultati..." ...>
+                          <div className="Consultati...">
+                            <div>
+                            <div className="Consultati...">
+                              <div>
+                              <form onSubmit={function handleSubmit} hidden={false} className="Consultati...">
+                                <fieldset
+-                                 data-brief-step="0"
+                                >
+                                  <legend>
+                                    <span>
++                                   {" Kendaraanmu"}
+-                                   {" "}
+                                  ...
+                                ...
+                              ...
+                          ...
+                ...
+              ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at legend (<anonymous>)
+    at ConsultationSection (components/ConsultationSection.tsx:137:193)
+    at Page (app\character-type\[[...edition]]\page.tsx:59:7)
+  135 |         </>}
+  136 |       </div>
+> 137 |       <div className={styles.paper} data-form-layout={formLayout} data-form-color={formLayout && COLORED_FORM_LAYOUTS.includes(formLayout) ? "" : undefined} data-current-step={guided ? step : undefined}>
+      |                                                                                                                                                                                                 ^
+  138 |         <div className={styles.paperHeading}><strong>ZAN / BRIEF</strong><span>KONSULTASI CUSTOM</span></div>
+  139 |         <form onSubmit={handleSubmit} hidden={reviewing} className={styles.form}>
+  140 |           {guided && <ol className={styles.stepList} aria-label="Tahap brief">
+[browser] Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template). 
+[browser] Uncaught Error: Hydration failed because the server rendered HTML didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <ErrorBoundary errorComponent={undefined} errorStyles={undefined} errorScripts={undefined}>
+      <LoadingBoundary name="material-t..." loading={null}>
+        <HTTPAccessFallbackBoundary notFound={undefined} forbidden={undefined} unauthorized={undefined}>
+          <RedirectBoundary>
+            <RedirectErrorBoundary router={{...}}>
+              <InnerLayoutRouter url="/material-..." tree={[...]} params={{}} renderTree={{...}} segmentPath={[...]} ...>
+                <SegmentViewNode type="page" pagePath="material-t...">
+                  <SegmentTrieNode>
+                  <Page>
+                    <main className="atelier-si...">
+                      <nav>
+                      <ContinuityHandoff effect="weave" hero={<NightLacquerHero>}>
+                        <div className="mc-scene" data-effect="weave" ref={{current:null}}>
+                          <div>
+                          <div className="mc-material">
+                            <span>
+                            <HomeMaterialSection>
+                              <section className="StudioSect..." id="material" data-nav-align="viewport" ...>
+                                <ScrollStage>
+                                <div
++                                 className="hm-collection"
+-                                 className="hm-collection hm-scroll-collection"
+                                  id="material-detail"
+-                                 data-scroll-steps="true"
+                                >
++                                 <div className="hm-material-list">
+-                                 <header className="hm-material-list hm-collection-heading">
+                                  ...
+                                ...
+                          ...
+                      ...
+                ...
+              ...
+
+    at <unknown> (https://react.dev/link/hydration-mismatch)
+    at div (<anonymous>)
+    at HomeMaterialSection (components/material-motion/HomeMaterialSection.tsx:90:5)
+    at Page (app\material-transition\page.tsx:52:91)
+  88 |       window.removeEventListener("resize", schedule);
+  89 |       cancelAnimationFrame(frame);
+> 90 |     };
+     |     ^
+  91 |   }, [chooseMaterial, materials.length]);
+  92 |   useEffect(() => {
+  93 |     const element = stage.current;

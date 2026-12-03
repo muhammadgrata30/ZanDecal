@@ -5,6 +5,8 @@ import HomeMaterialSection from "../components/material-motion/HomeMaterialSecti
 import "./home-material.css";
 import { GallerySection } from "../components/GallerySection";
 import { CustomStickerSection } from "../components/CustomStickerSection";
+import { TypeStudy } from "../components/sticker-services/type-study";
+import "../components/sticker-services/type-study.css";
 import { WorkflowSection } from "../components/WorkflowSection";
 import { ConsultationSection } from "../components/ConsultationSection";
 import { Footer } from "../components/Footer";
@@ -24,7 +26,7 @@ export default function Home() {
     <RacingNavbar/>
     <main id="main">
    <SectionCurtain variant="material" previous={<NightLacquerHero/>} next={<MaterialCurtain studio={<MotorStudio/>}><HomeMaterialSection/></MaterialCurtain>}/>
-      <CustomStickerSection/>
+      <CustomStickerSection services={<TypeStudy edition="panggung"/>}/>
       <PortfolioHandoff>
         <GallerySection/>
         <WorkflowSection/>

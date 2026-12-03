@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "mobile": false,
+    "width": 1440,
+    "scrollWidth": 1433,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 0.9540482076520068,
+    "frames": 49,
+    "heading": {
+      "left": 35.8125,
+      "right": 709.3125,
+      "top": 250,
+      "bottom": 553.0625
+    },
+    "bodyText": 820,
+    "dockTop": 935,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  },
+  {
+    "id": 2,
+    "mobile": false,
+    "width": 1440,
+    "scrollWidth": 1433,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 0.9620723036050561,
+    "frames": 44,
+    "heading": {
+      "left": 21.326309204101562,
+      "right": 637.7987213134766,
+      "top": 220,
+      "bottom": 631.828125
+    },
+    "bodyText": 820,
+    "dockTop": 935,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  },
+  {
+    "id": 3,
+    "mobile": false,
+    "width": 1440,
+    "scrollWidth": 1433,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 1,
+    "frames": 41,
+    "heading": {
+      "left": 0,
+      "right": 1433,
+      "top": 90,
+      "bottom": 90
+    },
+    "bodyText": 885,
+    "dockTop": 935,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  },
+  {
+    "id": 4,
+    "mobile": false,
+    "width": 1440,
+    "scrollWidth": 1433,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 1,
+    "frames": 53,
+    "heading": {
+      "left": 95.296875,
+      "right": 711.484375,
+      "top": 180,
+      "bottom": 619.296875
+    },
+    "bodyText": 850,
+    "dockTop": 935,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  },
+  {
+    "id": 5,
+    "mobile": false,
+    "width": 1440,
+    "scrollWidth": 1433,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 0.949157995752499,
+    "frames": 69,
+    "heading": {
+      "left": 35.8125,
+      "right": 680.65625,
+      "top": 230,
+      "bottom": 509.53125
+    },
+    "bodyText": 800,
+    "dockTop": 935,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  },
+  {
+    "id": 1,
+    "mobile": true,
+    "width": 390,
+    "scrollWidth": 390,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 1,
+    "frames": 82,
+    "heading": {
+      "left": 23.390625,
+      "right": 366.578125,
+      "top": 143.46875,
+      "bottom": 333.703125
+    },
+    "bodyText": 388.65625,
+    "dockTop": 789,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  },
+  {
+    "id": 2,
+    "mobile": true,
+    "width": 390,
+    "scrollWidth": 390,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 1,
+    "frames": 128,
+    "heading": {
+      "left": 20.028385162353516,
+      "right": 369.940372467041,
+      "top": 143.46875,
+      "bottom": 355.8125
+    },
+    "bodyText": 405.53125,
+    "dockTop": 789,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  },
+  {
+    "id": 3,
+    "mobile": true,
+    "width": 390,
+    "scrollWidth": 390,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 1,
+    "frames": 102,
+    "heading": {
+      "left": 0,
+      "right": 390,
+      "top": 68,
+      "bottom": 68
+    },
+    "bodyText": 725.84375,
+    "dockTop": 789,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  },
+  {
+    "id": 4,
+    "mobile": true,
+    "width": 390,
+    "scrollWidth": 390,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 1,
+    "frames": 123,
+    "heading": {
+      "left": 27.296875,
+      "right": 354.890625,
+      "top": 135.03125,
+      "bottom": 363.53125
+    },
+    "bodyText": 734.28125,
+    "dockTop": 789,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  },
+  {
+    "id": 5,
+    "mobile": true,
+    "width": 390,
+    "scrollWidth": 390,
+    "calls": 5,
+    "triangles": 1956,
+    "fpsCap": 30,
+    "pixelRatio": 1,
+    "frames": 130,
+    "heading": {
+      "left": 23.390625,
+      "right": 366.578125,
+      "top": 151.90625,
+      "bottom": 325.65625
+    },
+    "bodyText": 397.09375,
+    "dockTop": 789,
+    "pausedFrameDelta": 0,
+    "errors": [],
+    "heavy": []
+  }
+]

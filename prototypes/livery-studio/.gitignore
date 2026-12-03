@@ -1,0 +1,4 @@
+.next/
+.qa/
+*.tsbuildinfo
+dev.*.log

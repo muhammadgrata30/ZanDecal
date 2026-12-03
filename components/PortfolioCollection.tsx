@@ -26,20 +26,60 @@ export function PortfolioCollection({compact=false}:{compact?:boolean}){
   media.add('(prefers-reduced-motion: no-preference)',()=>{
    const context=gsap.context(()=>{
     gsap.fromTo('.archive-collection-heading',{autoAlpha:0,y:28},{autoAlpha:1,y:0,duration:.8,ease:'power3.out'});
-    root.current?.querySelectorAll('.archive-project').forEach((card,index)=>{
-     gsap.fromTo(card,{autoAlpha:0,y:45},{autoAlpha:1,y:0,duration:.85,delay:index%2*.08,ease:'power3.out',clearProps:'opacity,visibility,transform',scrollTrigger:{trigger:card,start:'top 94%',once:true}});
-     const photo=card.querySelector('.archive-project-image>img');
-     if(photo&&matchMedia('(min-width:768px)').matches)gsap.fromTo(photo,{scale:1.1,yPercent:-4},{scale:1.1,yPercent:4,ease:'none',scrollTrigger:{trigger:card,start:'top bottom',end:'bottom top',scrub:.6}});
-    });
+    const chars=root.current?.querySelectorAll('.archive-g1-char');
+    if(chars?.length){
+     gsap.fromTo(chars,{yPercent:115,opacity:0},{yPercent:0,opacity:1,stagger:.045,duration:.85,ease:'power4.out'});
+    }
+    const ticker=root.current?.querySelector('.archive-g1-ticker');
+    if(ticker){
+     gsap.to(ticker,{xPercent:-50,duration:22,ease:'none',repeat:-1});
+    }
+    const rows=root.current?.querySelectorAll('.archive-kinetic-row');
+    if(rows?.length){
+     gsap.fromTo(rows,{autoAlpha:0,y:36},{autoAlpha:1,y:0,stagger:.08,duration:.75,ease:'power3.out',clearProps:'opacity,visibility,transform',scrollTrigger:{trigger:root.current,start:'top 82%',once:true}});
+    }
    },root);return()=>context.revert();
   });return()=>media.revert();
  },[items]);
  return <div ref={root} className="archive-collection" id="gallery-collection">
-  <div className="archive-collection-heading"><h2>{compact?<>Arsip <em>karakter.</em></>:<>Gallery<em>.</em></>}<sup>({String(projects.length).padStart(2,'0')})</sup></h2><p>{compact?<>Beberapa karakter pilihan.<br/>Seluruh dokumentasinya ada di Gallery.</>:<>Satu katalog, satu proyek.<br/>Lihat foto, video, dan history pengerjaannya.</>}</p></div>
-  {!compact&&<><div className="archive-toolbar"><div role="group" aria-label="Filter kategori galeri">{[['all','Semua'],['mobil','Mobil'],['motor','Motor'],['sticker','Custom Sticker']].map(([value,label])=><button key={value} type="button" aria-pressed={filter===value} onClick={()=>setFilter(value)}>{label}<sup>{value==='all'?projects.length:projects.filter(item=>item.category===value).length}</sup></button>)}</div><label><Search size={16}/><input type="search" aria-label="Cari katalog" placeholder="Cari kendaraan atau proyek…" value={query} onChange={event=>setQuery(event.target.value)}/></label></div><p className="archive-result" role="status">{String(items.length).padStart(2,'0')} KATALOG / FOTO & VIDEO</p></>}
-  <div className="archive-projects">{items.map(item=>{
+  {compact?<div className="archive-collection-heading"><h2>Arsip <em>karakter.</em><sup>({String(projects.length).padStart(2,'0')})</sup></h2><p>Beberapa karakter pilihan.<br/>Seluruh dokumentasinya ada di Gallery.</p></div>:<header className="archive-g1-head">
+   <h1 className="archive-g1-title" aria-label="Gallery.">{'GALLERY'.split('').map((ch,i)=><span key={i} className="archive-g1-char">{ch}</span>)}<span className="archive-g1-char archive-g1-dot">.</span></h1>
+   <div className="archive-g1-ticker-wrap" aria-hidden="true"><div className="archive-g1-ticker"><span>ARSIP KARAKTER ZAN DECAL</span><span>•</span><span>{String(projects.length).padStart(2,'0')} PROYEK DOKUMENTASI</span><span>•</span><span>MOBIL · MOTOR · CUSTOM STICKER</span><span>•</span><span>ARSIP KARAKTER ZAN DECAL</span><span>•</span><span>{String(projects.length).padStart(2,'0')} PROYEK DOKUMENTASI</span><span>•</span><span>MOBIL · MOTOR · CUSTOM STICKER</span></div></div>
+   <div className="archive-g1-toolbar">
+    <div className="archive-g1-tabs" role="group" aria-label="Filter kategori galeri">{[['all','Semua'],['mobil','Mobil'],['motor','Motor'],['sticker','Custom Sticker']].map(([value,label])=><button key={value} type="button" className="archive-g1-tab" aria-pressed={filter===value} onClick={()=>setFilter(value)}>{label}<sup>{String(value==='all'?projects.length:projects.filter(item=>item.category===value).length).padStart(2,'0')}</sup></button>)}</div>
+    <label className="archive-g1-search"><Search size={16}/><input type="search" aria-label="Cari katalog" placeholder="Cari kendaraan atau proyek…" value={query} onChange={event=>setQuery(event.target.value)}/></label>
+   </div>
+   <p className="archive-result" role="status">{String(items.length).padStart(2,'0')} KATALOG / FOTO &amp; VIDEO</p>
+  </header>}
+  <div className="archive-kinetic-list">{items.map((item,index)=>{
    const cover=portfolioCover(item)!,files=portfolioMedia(item);
-   return <button className="archive-project" key={item.id} type="button" aria-label={`Buka album ${item.title}`} onClick={()=>setSelected(item)}><span className="archive-project-label"><span>{item.categoryLabel}</span><span>ZD / {String(item.id).padStart(3,'0')}</span></span><span className="archive-project-image">{cover.type==='photo'?<Image src={publicImage(cover.src)} alt={item.title} width={1536} height={1024} sizes="(max-width:760px) 90vw,55vw" unoptimized onLoad={()=>ScrollTrigger.refresh()}/>:<video src={cover.src} poster={cover.posterSrc||undefined} muted playsInline preload="metadata"/>}<span className="archive-media-count"><span><Images size={13}/>{files.filter(file=>file.type==='photo').length} foto</span><span><Film size={13}/>{files.filter(file=>file.type==='video').length} video</span></span></span><span className="archive-project-meta"><span><strong>{item.title}</strong><small>{item.vehicleModel}</small></span><span>Buka album <ArrowUpRight size={19}/></span></span></button>;
+   return <button className="archive-kinetic-row" key={item.id} type="button" aria-label={`Buka album ${item.title}`} onClick={()=>setSelected(item)}>
+    <span className="archive-kinetic-head">
+     <span className="archive-kinetic-num">{String(index+1).padStart(2,'0')}</span>
+     <span className="archive-kinetic-title">
+      <h3>{item.title}</h3>
+      <span className="archive-kinetic-sub">{item.categoryLabel} · {item.vehicleModel} · ZD-{String(item.id).padStart(3,'0')}</span>
+     </span>
+     <span className="archive-kinetic-cta">Buka album <ArrowUpRight size={18}/></span>
+    </span>
+    <span className="archive-kinetic-drawer">
+     <span className="archive-kinetic-drawer-inner">
+      <span className="archive-kinetic-card">
+       <span className="archive-kinetic-media">
+        {cover.type==='photo'?<Image src={publicImage(cover.src)} alt={item.title} width={1536} height={1024} sizes="(max-width:760px) 92vw,45vw" unoptimized onLoad={()=>ScrollTrigger.refresh()}/>:<video src={cover.src} poster={cover.posterSrc||undefined} muted playsInline preload="metadata"/>}
+       </span>
+       <span className="archive-kinetic-copy">
+        <p>{item.description}</p>
+        <span className="archive-kinetic-specs">
+         <span>{item.finishType}</span>
+         <span className="inline-flex items-center gap-1"><Images size={12}/>{files.filter(file=>file.type==='photo').length} foto</span>
+         <span className="inline-flex items-center gap-1"><Film size={12}/>{files.filter(file=>file.type==='video').length} video</span>
+        </span>
+       </span>
+      </span>
+     </span>
+    </span>
+   </button>;
   })}</div>
   {!items.length&&<p className="archive-empty">Belum ada katalog yang cocok. Coba kategori atau kata pencarian lain.</p>}
   {compact&&<div className="archive-all"><p>Foto, video, dan dokumentasi setiap karakter.</p><ArchiveLink>Lihat semua arsip <ArrowUpRight size={24}/></ArchiveLink></div>}

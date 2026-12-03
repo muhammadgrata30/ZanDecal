@@ -1,0 +1,72 @@
+[
+  {
+    "option": 1,
+    "mobile": false,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  },
+  {
+    "option": 2,
+    "mobile": false,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  },
+  {
+    "option": 3,
+    "mobile": false,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  },
+  {
+    "option": 4,
+    "mobile": false,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  },
+  {
+    "option": 5,
+    "mobile": false,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  },
+  {
+    "option": 1,
+    "mobile": true,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  },
+  {
+    "option": 2,
+    "mobile": true,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  },
+  {
+    "option": 3,
+    "mobile": true,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  },
+  {
+    "option": 4,
+    "mobile": true,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  },
+  {
+    "option": 5,
+    "mobile": true,
+    "errors": [],
+    "album": true,
+    "archiveReturn": true
+  }
+]

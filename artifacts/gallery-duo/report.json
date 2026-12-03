@@ -1,0 +1,92 @@
+[
+  {
+    "mode": 1,
+    "mobile": false,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  },
+  {
+    "mode": 2,
+    "mobile": false,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  },
+  {
+    "mode": 3,
+    "mobile": false,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  },
+  {
+    "mode": 4,
+    "mobile": false,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  },
+  {
+    "mode": 5,
+    "mobile": false,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  },
+  {
+    "mode": 1,
+    "mobile": true,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  },
+  {
+    "mode": 2,
+    "mobile": true,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  },
+  {
+    "mode": 3,
+    "mobile": true,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  },
+  {
+    "mode": 4,
+    "mobile": true,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  },
+  {
+    "mode": 5,
+    "mobile": true,
+    "twoPhotos": true,
+    "viewer": true,
+    "archiveReturn": true,
+    "reverse": true,
+    "errors": []
+  }
+]

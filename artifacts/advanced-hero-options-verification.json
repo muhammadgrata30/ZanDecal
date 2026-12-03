@@ -1,0 +1,142 @@
+[
+  {
+    "id": 11,
+    "desktop": {
+      "heading": "SATU LAPIS. BEDA TOTAL.",
+      "canvas": 1218,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 0
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 173.46875,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 379.734375,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS",
+    "backgroundWebGL": "PASS: frame progression, pointer event, independent pause"
+  },
+  {
+    "id": 12,
+    "desktop": {
+      "heading": "FROM ORDINARY TO ICON.",
+      "canvas": 1433,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 0
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 171.96875,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 378.234375,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS",
+    "backgroundWebGL": "PASS: frame progression, pointer event, independent pause"
+  },
+  {
+    "id": 13,
+    "desktop": {
+      "heading": "BEYOND THE FORM.",
+      "canvas": 1433,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 0
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 176.765625,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 383.03125,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS",
+    "backgroundWebGL": "PASS: frame progression, pointer event, independent pause"
+  },
+  {
+    "id": 14,
+    "desktop": {
+      "heading": "PILIH WARNA. JADI IKON.",
+      "canvas": 1218,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 0
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 183.859375,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 390.125,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS",
+    "backgroundWebGL": "PASS: frame progression, pointer event, independent pause"
+  },
+  {
+    "id": 15,
+    "desktop": {
+      "heading": "CUT TO STAND OUT.",
+      "canvas": 1433,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 0
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 196.953125,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 403.21875,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS",
+    "backgroundWebGL": "PASS: frame progression, pointer event, independent pause"
+  }
+]

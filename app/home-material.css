@@ -10,7 +10,63 @@
 @keyframes hm-spec-detail{from{opacity:0;transform:translateX(22px)}to{opacity:1;transform:translateX(0)}}
 @keyframes hm-spec-rule{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @media(hover:hover){.hm-spec-sheet>a:hover{color:#9376bd}}
-.hm-image-stage{position:relative;min-height:620px;height:min(780px,85svh);overflow:hidden;isolation:isolate;background:var(--bg-primary)}.hm-decal-viewport{position:absolute;inset:0 -9% 0 14%;display:grid;align-items:center;overflow:hidden}.hm-decal-arrival{width:100%;animation:hm-decal-arrive 1.65s cubic-bezier(.19,1,.22,1) both}.hm-decal-image{width:100%;height:auto;display:block;transform:rotate(-9deg);overflow:visible}.hm-decal-fold{opacity:.7}.hm-decal-shine{opacity:.8}.hm-decal-grain{opacity:.13}.hm-decal-arrival[data-finish=satin] .hm-decal-shine{opacity:.25}.hm-decal-arrival[data-finish=satin] .hm-decal-grain{opacity:.27}.hm-decal-arrival[data-finish=matte] .hm-decal-shine{opacity:.04}.hm-decal-arrival[data-finish=matte] .hm-decal-fold{opacity:.4}.hm-decal-arrival[data-finish=matte] .hm-decal-grain{opacity:.48}.hm-flat-shade{position:absolute;inset:0 45% 0 0;background:linear-gradient(90deg,var(--bg-primary) 8%,var(--bg-primary) 22%,transparent);pointer-events:none;z-index:1}.hm-flat-heading{position:absolute;left:6%;top:10%;z-index:2;pointer-events:none}.hm-flat-heading h2{font-family:var(--font-geist-sans),sans-serif;font-size:clamp(48px,6.2vw,100px);font-weight:900;letter-spacing:-.085em;line-height:.98;margin-top:28px}.hm-flat-heading h2>span{display:block}.hm-flat-heading .hm-outline{color:transparent;-webkit-text-stroke:1.2px var(--text-main);letter-spacing:-.075em}.hm-flat-heading>p{font-size:12px;line-height:1.8;color:var(--text-muted);margin-top:28px}.hm-flat-caption{position:absolute;right:6%;bottom:8%;display:flex;flex-direction:column;gap:8px;text-align:right;z-index:2}.hm-flat-caption>span{font:10px var(--font-geist-mono),monospace;letter-spacing:2px;color:var(--text-muted)}.hm-flat-caption>strong{font-family:var(--font-geist-sans),sans-serif;font-weight:700;font-size:clamp(28px,4vw,52px);letter-spacing:-.06em}.hm-flat-caption>small{color:var(--text-muted);font-size:12px}.hm-wind-control{position:absolute;left:6%;bottom:8%;z-index:3;display:flex;align-items:center;gap:10px;border:1px solid var(--hm-line);border-radius:40px;padding:10px 18px;background:var(--bg-surface);font-size:11px!important}.hm-image-stage[data-paused=true] .hm-decal-arrival{animation-play-state:paused}.hm-flat .hm-choices{position:relative;z-index:3}.hm-flat .hm-note{padding-bottom:42px}
+.hm-image-stage{position:relative;min-height:620px;height:min(780px,85svh);overflow:visible;isolation:isolate;background:var(--bg-primary)}.hm-decal-viewport{position:absolute;inset:-10% -14% -12% -10%;display:grid;align-items:center;overflow:visible}.hm-decal-arrival{width:100%;animation:hm-decal-arrive 1.65s cubic-bezier(.19,1,.22,1) both}.hm-decal-image{width:100%;height:auto;display:block;transform:rotate(-9deg);overflow:visible}.hm-decal-fold{opacity:.7}.hm-decal-shine{opacity:.8}.hm-decal-grain{opacity:.13}.hm-decal-arrival[data-finish=satin] .hm-decal-shine{opacity:.25}.hm-decal-arrival[data-finish=satin] .hm-decal-grain{opacity:.27}.hm-decal-arrival[data-finish=matte] .hm-decal-shine{opacity:.04}.hm-decal-arrival[data-finish=matte] .hm-decal-fold{opacity:.4}.hm-decal-arrival[data-finish=matte] .hm-decal-grain{opacity:.48}.hm-flat-shade{position:absolute;inset:0 45% 0 0;background:linear-gradient(90deg,var(--bg-primary) 8%,var(--bg-primary) 22%,transparent);pointer-events:none;z-index:1}.hm-flat-heading{position:absolute;left:6%;top:10%;z-index:2;pointer-events:none}.hm-flat-heading h2{font-family:var(--font-geist-sans),sans-serif;font-size:clamp(48px,6.2vw,100px);font-weight:900;letter-spacing:-.085em;line-height:.98;margin-top:28px}.hm-flat-heading h2>span{display:block}.hm-flat-heading .hm-outline{color:transparent;-webkit-text-stroke:1.2px var(--text-main);letter-spacing:-.075em}.hm-flat-heading>p{font-size:12px;line-height:1.8;color:var(--text-muted);margin-top:28px}.hm-flat-caption{position:absolute;right:6%;bottom:8%;display:flex;flex-direction:column;gap:8px;text-align:right;z-index:2}.hm-flat-caption>span{font:10px var(--font-geist-mono),monospace;letter-spacing:2px;color:var(--text-muted)}.hm-flat-caption>strong{font-family:var(--font-geist-sans),sans-serif;font-weight:700;font-size:clamp(28px,4vw,52px);letter-spacing:-.06em}.hm-flat-caption>small{color:var(--text-muted);font-size:12px}.hm-wind-control{position:absolute;left:6%;bottom:8%;z-index:3;display:flex;align-items:center;gap:10px;border:1px solid var(--hm-line);border-radius:40px;padding:10px 18px;background:var(--bg-surface);font-size:11px!important}.hm-image-stage[data-paused=true] .hm-decal-arrival{animation-play-state:paused}.hm-flat .hm-choices{position:relative;z-index:3}.hm-flat .hm-note{padding-bottom:42px}
 @keyframes hm-decal-arrive{from{opacity:0;transform:translateX(90%)}to{opacity:1;transform:translateX(0)}}
 @media(max-width:600px){.hm-image-stage{min-height:450px;height:62svh;max-height:570px}.hm-flat-heading{left:5%;top:9%}.hm-flat-heading>.hm-eyebrow{font-size:8px;letter-spacing:1px}.hm-flat-heading h2{font-size:clamp(39px,10.7vw,63px);margin-top:24px;line-height:1.04}.hm-flat-heading>p{font-size:10px;margin-top:18px}.hm-decal-viewport{inset:9% -55% 8% 21%}.hm-decal-image{transform:rotate(-14deg)}.hm-flat-shade{right:34%}.hm-flat-caption{right:5%;bottom:7%;max-width:60%}.hm-flat-caption>span{font-size:8px;letter-spacing:1px}.hm-flat-caption>strong{font-size:29px}.hm-flat-caption>small{font-size:10px}.hm-wind-control{left:5%;bottom:7%;padding:8px 14px}.hm-flat .hm-choices{padding-block:22px;gap:20px}.hm-flat .hm-colors>div{max-height:170px}.hm-flat .hm-finishes button{padding:8px 14px}}
 @media(max-width:600px){.hm-spec-sheet{padding-left:18px}.hm-spec-sheet>h3{font-size:40px}.hm-spec-current{animation-duration:.48s}.hm-spec-current>:is(h3,p,dl,ul,a){animation:none}@keyframes hm-spec-enter{from{opacity:0;transform:translateX(32px)}to{opacity:1;transform:translateX(0)}}}
+/* The rail provides one scroll interval per material while the panel stays in view. */
+.hm-scroll-collection {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  row-gap: 24px;
+  scroll-margin-top: 84px;
+}
+.hm-scroll-collection .hm-collection-heading { grid-column: 1 / -1; }
+.hm-scroll-collection .hm-collection-heading > p { margin-bottom: 0; }
+.hm-scroll-collection .hm-material-steps { grid-column: 1; }
+.hm-scroll-collection .hm-specification { grid-column: 2; grid-row: 2; top: 92px; }
+.hm-scroll-collection[data-scroll-steps="true"] .hm-material-steps > button {
+  min-height: clamp(148px, 30svh, 310px);
+}
+.hm-material-steps > button[aria-pressed="true"] { background: var(--accent-glow); }
+.hm-scroll-collection .hm-spec-shell{max-height:calc(100svh - 110px);overflow:auto;scrollbar-width:thin}
+/* Clearer, bolder typography on right panels & realistic vinyl color swatches */
+.hm-eyebrow{font-size:12px;font-weight:700;color:var(--text-main)}
+.hm-choices legend{font-size:12px;font-weight:700;color:var(--text-main)}
+.hm-finishes button{font-size:14px;font-weight:700}
+.hm-colors button>span{width:28px;height:28px;background-image:radial-gradient(circle at 30% 28%,rgba(255,255,255,.58) 0%,rgba(255,255,255,.14) 34%,transparent 65%),linear-gradient(180deg,transparent 55%,rgba(0,0,0,.32) 100%);box-shadow:inset 0 1px 2px rgba(255,255,255,.35),0 2px 6px rgba(0,0,0,.18)}
+.hm-colors button>strong{font-size:13px;font-weight:700;color:var(--text-main)}
+.hm-decal-image{width:100%;height:auto;display:block}
+.hm-spec-sheet>h3{font-weight:800}
+.hm-spec-sheet>p{font-size:15px;font-weight:500;line-height:1.75;color:var(--text-main)}
+.hm-specification dl>div{font-size:14px}
+.hm-specification dt{font-weight:600;color:var(--text-muted)}
+.hm-specification dd{font-weight:700;color:var(--text-main)}
+.hm-specification li{font-size:14px;font-weight:500;color:var(--text-main)}
+.hm-spec-sheet>a{font-size:15px;font-weight:700}
+.hm-scroll-collection .hm-spec-shell:focus-visible { outline: 2px solid #a18cd1; outline-offset: 3px; }
+
+@media (max-width: 760px) {
+  .hm-scroll-collection { --hm-mobile-panel: min(42svh, 360px); grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .hm-scroll-collection .hm-specification { grid-column: 1; grid-row: 3; position: static; }
+  .hm-scroll-collection[data-scroll-steps="true"] .hm-material-steps {
+    grid-row: 2;
+    padding-top: calc(var(--hm-mobile-panel) + 18px);
+  }
+  .hm-scroll-collection[data-scroll-steps="true"] .hm-specification {
+    grid-row: 2;
+    position: sticky;
+    top: 72px;
+    z-index: 2;
+    align-self: start;
+    min-width: 0;
+    height: var(--hm-mobile-panel);
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--hm-line);
+  }
+  .hm-scroll-collection[data-scroll-steps="true"] .hm-spec-shell { max-height: 100%; }
+  .hm-scroll-collection .hm-spec-sheet { padding: 8px 12px 12px 16px; }
+  .hm-scroll-collection .hm-spec-sheet > h3 { font-size: clamp(25px, 6vw, 40px); margin-block: 8px; }
+  .hm-scroll-collection .hm-specification dl { margin-top: 12px; }
+  .hm-scroll-collection .hm-specification dl > div { padding-block: 7px; }
+  .hm-scroll-collection[data-scroll-steps="true"] .hm-material-steps > button { min-height: clamp(110px, 26svh, 220px); }
+}

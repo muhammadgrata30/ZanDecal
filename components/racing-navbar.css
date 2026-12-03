@@ -7,8 +7,8 @@
 .racing-label{font:800 italic clamp(20px,1.55vw,24px)/1 var(--font-display),sans-serif;text-transform:uppercase;letter-spacing:-.025em}
 .racing-links>a::after{content:"";position:absolute;bottom:6px;left:0;right:0;height:3px;background:#a18cd1;transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
 .racing-links>a:hover::after,.racing-links>a[aria-current]::after{transform:scaleX(1)}
-.racing-consult{display:flex;align-items:center;justify-content:center;gap:10px;flex-shrink:0;background:var(--nav-ink);color:var(--nav-paper);padding:12px 15px;font:700 italic 20px/1 var(--font-display),sans-serif;text-transform:uppercase;transition:background .2s,color .2s}
-.racing-consult:hover{background:#a18cd1;color:#0c0a14}.racing-consult svg{transition:transform .2s}.racing-consult:hover svg{transform:translateX(3px)}
+.racing-consult{display:flex;align-items:center;justify-content:center;gap:10px;flex-shrink:0;background:transparent;color:var(--nav-ink);border:1.5px solid var(--nav-ink);border-radius:9999px;padding:10px 18px;font:700 italic 19px/1 var(--font-display),sans-serif;text-transform:uppercase;transition:background .2s,color .2s,border-color .2s}
+.racing-consult:hover{background:#a18cd1;border-color:#a18cd1;color:#0c0a14}.racing-consult svg{transition:transform .2s}.racing-consult:hover svg{transform:translateX(3px)}
 .racing-toggle,.racing-links>.racing-mobile-consult{display:none}
 .racing-nav :focus-visible{outline:2px solid #76609f;outline-offset:6px}
 .apply-home section[id]{scroll-margin-top:76px}
@@ -21,19 +21,22 @@
 
 
 
-/* Let the hero surface run continuously behind the navigation. */
-.racing-nav{--nav-ink:#302e32;--nav-paper:#f5f3ef;transition:background-color .2s,border-color .2s}
-.racing-nav[data-over-hero=true]{background:transparent;border-bottom-color:transparent}
-html.dark .racing-nav{--nav-ink:#f0eaf4;--nav-paper:#17141d}
+/* Transparent over Hero, floating frosted card once scrolled down. */
+.racing-nav{--nav-ink:#302e32;--nav-paper:#f5f3ef;position:fixed;top:12px;left:clamp(14px,3vw,36px);right:clamp(14px,3vw,36px);z-index:40;height:68px;padding:0 clamp(18px,2.4vw,32px);background:color-mix(in srgb,var(--nav-paper) 92%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--border-strong);border-radius:16px;box-shadow:0 18px 42px -14px rgba(7,5,14,.28);transition:top .35s cubic-bezier(.16,1,.3,1),left .35s cubic-bezier(.16,1,.3,1),right .35s cubic-bezier(.16,1,.3,1),height .35s,padding .35s,border-radius .35s,background-color .3s,border-color .3s,box-shadow .3s}
+.racing-nav[data-over-hero=true]{top:0;left:0;right:0;height:76px;padding:0 clamp(24px,3vw,56px);background:transparent;backdrop-filter:none;-webkit-backdrop-filter:none;border-color:transparent;border-radius:0;box-shadow:none}
+html.dark .racing-nav{--nav-ink:#f0eaf4;--nav-paper:#17141d;box-shadow:0 16px 40px -12px rgba(0,0,0,.58)}
+html.dark .racing-nav[data-over-hero=true]{box-shadow:none}
 html.dark .racing-brand img{filter:brightness(0) invert(1)}
 @media(min-width:1200px){.racing-nav{display:grid;grid-template-columns:minmax(140px,1fr) auto minmax(140px,1fr)}.racing-brand{width:118px;justify-self:start}.racing-consult{justify-self:end}}
+@media(max-width:1199px){.racing-nav{top:10px;left:14px;right:14px;height:64px;padding-inline:18px}.racing-nav[data-over-hero=true]{top:0;left:0;right:0;height:72px;padding-inline:28px}.racing-links{inset:calc(100% + 8px) 0 auto;border:1px solid var(--border-strong)}}
+@media(max-width:600px){.racing-nav{top:8px;left:10px;right:10px;height:60px;padding-inline:14px}.racing-nav[data-over-hero=true]{top:0;left:0;right:0;height:64px;padding-inline:20px}.racing-links{top:calc(100% + 8px)}}
 
-.racing-actions{display:flex;align-items:center;justify-content:flex-end;gap:18px;margin-left:auto}
-.racing-theme{display:flex;align-items:center;gap:12px;color:var(--nav-ink)}
-.racing-theme button{display:flex;align-items:center;gap:5px;position:relative;min-height:44px;padding:8px 0;border:0;background:transparent;color:inherit;opacity:.55;font:700 16px/1 var(--font-display),sans-serif;text-transform:uppercase;cursor:pointer}
-.racing-theme button[aria-pressed=true]{opacity:1}
-.racing-theme button::after{content:"";position:absolute;bottom:5px;left:0;right:0;height:2px;background:#a18cd1;transform:scaleX(0);transition:transform .2s}
-.racing-theme button[aria-pressed=true]::after,.racing-theme button:hover::after{transform:scaleX(1)}
+.racing-actions{display:flex;align-items:center;justify-content:flex-end;gap:14px;margin-left:auto}
+.racing-theme{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--border-strong);border-radius:9999px;background:color-mix(in srgb,var(--nav-ink) 5%,transparent);color:var(--nav-ink)}
+.racing-theme button{display:inline-flex;align-items:center;gap:6px;position:relative;min-height:34px;padding:6px 12px;border:0;border-radius:9999px;background:transparent;color:inherit;opacity:.65;font:700 13px/1 var(--font-display),sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;transition:background .25s cubic-bezier(.16,1,.3,1),color .25s,opacity .25s}
+.racing-theme button:hover{opacity:1}
+.racing-theme button[aria-pressed=true]{opacity:1;background:var(--nav-ink);color:var(--nav-paper)}
+.racing-theme button::after{display:none}
 @media(min-width:1200px){.racing-actions{justify-self:end;margin-left:0}}
 @media(max-width:600px){.racing-actions{gap:14px}.racing-theme{gap:8px}.racing-theme button{padding-inline:4px;min-width:30px;justify-content:center}.racing-theme button span{display:none}}
 .apply-home section[id],#komisi-visual{scroll-margin-top:var(--nav-offset,88px)}

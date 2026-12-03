@@ -1,0 +1,266 @@
+[1110/132147.344:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/132147.354:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/132147.362:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/132406.565:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/132406.579:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/151328.562:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/151328.570:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/151328.570:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/151837.217:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/151837.225:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/151837.225:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/152601.621:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/152601.627:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/152601.627:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/153605.814:WARNING:ui\gl\angle_platform_impl.cc:52] MemoryTracking.cpp:54 (rx::(anonymous namespace)::OutputMemoryLogStream): Currently allocated size for memory allocation type (TextureImage): 61049408 | Count: 76
+--> Heap index 0: 61049408 | Count: 76
+
+[1110/153605.820:WARNING:ui\gl\angle_platform_impl.cc:52] MemoryTracking.cpp:54 (rx::(anonymous namespace)::OutputMemoryLogStream): Currently allocated size for memory allocation type (RenderBufferStorageImage): 9216 | Count: 5
+--> Heap index 0: 9216 | Count: 5
+
+[1110/153605.820:WARNING:ui\gl\angle_platform_impl.cc:52] MemoryTracking.cpp:54 (rx::(anonymous namespace)::OutputMemoryLogStream): Currently allocated size for memory allocation type (Buffer): 9633808 | Count: 6
+--> Heap index 0: 9633808 | Count: 6
+
+[1110/153605.820:WARNING:ui\gl\angle_platform_impl.cc:52] MemoryTracking.cpp:54 (rx::(anonymous namespace)::OutputMemoryLogStream): Memory heap info
+
+* Available memory heaps:
+0 | Heap size: 2147483648 | Flags: 0x1
+
+* Available memory types:
+0 | Heap index: 0 | Property flags: 0xf
+
+[1110/153605.820:WARNING:ui\gl\angle_platform_impl.cc:52] Debug.cpp:184 (gl::Debug::insertMessage): GL error: HIGH: Error: 0x00000505, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_helpers.cpp, rx::vk::DescriptorPoolHelper::init:3624. Internal Vulkan error (-1): A host memory allocation has failed.
+[1110/153605.860:ERROR:gpu\command_buffer\service\shared_context_state.cc:227] Skia shader compilation error (was cached = 0)
+------------------------
+#extension GL_NV_shader_noperspective_interpolation: require
+uniform float4 sk_RTAdjust;uniform float2 uatlas_adjust_S0;uniform float3x3 umatrix_S1_c0_c0_c1;in float4 fillBounds;in float4 affineMatrix;in float2 translate;in half4 color;in float4 locations;noperspective out float2 vatlasCoord_S0;flat out half4 vcolor_S0;noperspective out float2 vTransformedCoords_7_S0;void main() {float2 unitCoord = float2(sk_VertexID & 1, sk_VertexID >> 1);float2 devCoord = mix(fillBounds.xy, fillBounds.zw, unitCoord);float2x2 M = float2x2(affineMatrix.xy, affineMatrix.zw);float2 localCoord = inverse(M) * (devCoord - translate);float2 atlasTopLeft = float2(abs(locations.x) - 1, locations.y);float2 devTopLeft = locations.zw;bool transposed = locations.x < 0;float2 atlasCoord = devCoord - devTopLeft;if (transposed) {atlasCoord = atlasCoord.yx;}atlasCoord += atlasTopLeft;vatlasCoord_S0 = atlasCoord * uatlas_adjust_S0;vcolor_S0 = color;sk_Position = devCoord.xy01;{
+vTransformedCoords_7_S0 = float3x2(umatrix_S1_c0_c0_c1) * localCoord.xy1;
+}
+}
+#extension GL_NV_shader_noperspective_interpolation: require
+uniform float4 uscale_S1_c0_c0_c0_c0[2];uniform float4 ubias_S1_c0_c0_c0_c0[2];uniform half uthreshold_S1_c0_c0_c0_c0;uniform float3x3 umatrix_S1_c0_c0_c1;uniform half4 uleftBorderColor_S1_c0_c0;uniform half4 urightBorderColor_S1_c0_c0;uniform float3x3 umatrix_S1_c1;uniform half urange_S1;sampler2D uTextureSampler_0_S0;
+sampler2D uTextureSampler_0_S1;
+noperspective in float2 vatlasCoord_S0;flat in half4 vcolor_S0;noperspective in float2 vTransformedCoords_7_S0;half4 DualIntervalColorizer_S1_c0_c0_c0_c0(half4 _input, float2 _coords) {
+half4 _tmp_0_inColor = _input;
+float2 _tmp_1_coords = _coords;
+half t = half(_tmp_1_coords.x);
+float4 s;
+float4 b;
+
+if (t < uthreshold_S1_c0_c0_c0_c0) {
+s = uscale_S1_c0_c0_c0_c0[0];
+b = ubias_S1_c0_c0_c0_c0[0];
+} else {
+s = uscale_S1_c0_c0_c0_c0[1];
+b = ubias_S1_c0_c0_c0_c0[1];
+}
+return half4(half4(float(t) * s + b));
+}
+
+half4 color_xform_S1_c0_c0_c0(float4 color) {
+color.rgb *= color.a;return half4(color);}
+
+half4 ColorSpaceXform_S1_c0_c0_c0(half4 _input, float2 _coords) {
+return color_xform_S1_c0_c0_c0(DualIntervalColorizer_S1_c0_c0_c0_c0(_input, _coords));}
+
+half4 LinearLayout_S1_c0_c0_c1_c0(half4 _input) {
+half4 _tmp_2_inColor = _input;
+float2 _tmp_3_coords = vTransformedCoords_7_S0;
+return half4(half4(half(_tmp_3_coords.x + 1e-05), 1.0, 0.0, 0.0));
+}
+
+half4 MatrixEffect_S1_c0_c0_c1(half4 _input) {
+return LinearLayout_S1_c0_c0_c1_c0(_input);
+}
+
+half4 ClampedGradient_S1_c0_c0(half4 _input) {
+half4 _tmp_4_inColor = _input;
+half4 t = MatrixEffect_S1_c0_c0_c1(_tmp_4_inColor);
+half4 outColor;
+if (!bool(int(1)) && t.y < 0.0) {
+outColor = half4(0.0);
+} else if (t.x < 0.0) {
+outColor = uleftBorderColor_S1_c0_c0;
+} else if (t.x > 1.0) {
+outColor = urightBorderColor_S1_c0_c0;
+} else {
+outColor = ColorSpaceXform_S1_c0_c0_c0(_tmp_4_inColor, float2(half2(t.x, 0.0)));
+}
+return half4(outColor);
+}
+
+half4 DisableCoverageAsAlpha_S1_c0(half4 _input) {
+_input = ClampedGradient_S1_c0_c0(_input);
+half4 _tmp_5_inColor = _input;
+return half4(_input);
+}
+
+half4 TextureEffect_S1_c1_c0(half4 _input, float2 _coords) {
+return sample(uTextureSampler_0_S1, _coords).000r;}
+
+half4 MatrixEffect_S1_c1(half4 _input, float2 _coords) {
+return TextureEffect_S1_c1_c0(_input, float3x2(umatrix_S1_c1) * _coords.xy1);
+}
+
+half4 Dither_S1(half4 _input) {
+half4 _tmp_6_inColor = _input;
+half4 color = DisableCoverageAsAlpha_S1_c0(_tmp_6_inColor);
+half value = MatrixEffect_S1_c1(_tmp_6_inColor, sk_FragCoord.xy).w - 0.5;
+return half4(half4(clamp(color.xyz + value * urange_S1, 0.0, color.w), color.w));
+}
+
+void main() {half4 outputCoverage_S0 = half4(1);half atlasCoverage = sample(uTextureSampler_0_S0, vatlasCoord_S0).000r.a;outputCoverage_S0 *= atlasCoverage;half4 outputColor_S0;outputColor_S0 = vcolor_S0;half4 output_S1;output_S1 = Dither_S1(outputColor_S0);{
+sk_FragColor = output_S1 * outputCoverage_S0;}}
+#version 300 es
+
+#extension GL_NV_shader_noperspective_interpolation : require
+precision mediump float;
+precision mediump sampler2D;
+uniform highp vec4 sk_RTAdjust;
+uniform highp vec2 uatlas_adjust_S0;
+uniform highp mat3 umatrix_S1_c0_c0_c1;
+in highp vec4 fillBounds;
+in highp vec4 affineMatrix;
+in highp vec2 translate;
+in mediump vec4 color;
+in highp vec4 locations;
+noperspective out highp vec2 vatlasCoord_S0;
+flat out mediump vec4 vcolor_S0;
+noperspective out highp vec2 vTransformedCoords_7_S0;
+void main() {
+highp vec2 unitCoord = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));
+highp vec2 devCoord = mix(fillBounds.xy, fillBounds.zw, unitCoord);
+highp mat2 M = mat2(affineMatrix.xy, affineMatrix.zw);
+highp vec2 localCoord = inverse(M) * (devCoord - translate);
+highp vec2 atlasTopLeft = vec2(abs(locations.x) - 1.0, locations.y);
+highp vec2 devTopLeft = locations.zw;
+bool transposed = locations.x < 0.0;
+highp vec2 atlasCoord = devCoord - devTopLeft;
+if (transposed) {
+atlasCoord = atlasCoord.yx;
+}
+atlasCoord += atlasTopLeft;
+vatlasCoord_S0 = atlasCoord * uatlas_adjust_S0;
+vcolor_S0 = color;
+gl_Position = vec4(devCoord, 0.0, 1.0);
+{
+vTransformedCoords_7_S0 = mat3x2(umatrix_S1_c0_c0_c1) * vec3(localCoord, 1.0);
+}
+gl_Position = vec4(gl_Position.xy * sk_RTAdjust.xz + gl_Position.ww * sk_RTAdjust.yw, 0.0, gl_Position.w);
+}
+
+#version 300 es
+
+#extension GL_NV_shader_noperspective_interpolation : require
+uniform highp vec2 u_skRTFlip;
+precision mediump float;
+precision mediump sampler2D;
+out mediump vec4 sk_FragColor;
+uniform highp vec4 uscale_S1_c0_c0_c0_c0[2];
+uniform highp vec4 ubias_S1_c0_c0_c0_c0[2];
+uniform mediump float uthreshold_S1_c0_c0_c0_c0;
+uniform highp mat3 umatrix_S1_c0_c0_c1;
+uniform mediump vec4 uleftBorderColor_S1_c0_c0;
+uniform mediump vec4 urightBorderColor_S1_c0_c0;
+uniform highp mat3 umatrix_S1_c1;
+uniform mediump float urange_S1;
+uniform sampler2D uTextureSampler_0_S0;
+uniform sampler2D uTextureSampler_0_S1;
+noperspective in highp vec2 vatlasCoord_S0;
+flat in mediump vec4 vcolor_S0;
+noperspective in highp vec2 vTransformedCoords_7_S0;
+void main() {
+highp     vec4 sk_FragCoord = vec4(gl_FragCoord.x, u_skRTFlip.x + u_skRTFlip.y * gl_FragCoord.y, gl_FragCoord.z, gl_FragCoord.w);
+mediump vec4 outputCoverage_S0 = vec4(1.0);
+mediump float atlasCoverage = texture(uTextureSampler_0_S0, vatlasCoord_S0, -0.475).x;
+outputCoverage_S0 *= atlasCoverage;
+mediump vec4 outputColor_S0 = vcolor_S0;
+mediump vec4 _40_tmp_6_inColor = outputColor_S0;
+mediump vec4 _41_input = _40_tmp_6_inColor;
+highp vec2 _44_tmp_3_coords = vTransformedCoords_7_S0;
+mediump vec4 _45_t = vec4(_44_tmp_3_coords.x + 1e-05, 1.0, 0.0, 0.0);
+mediump vec4 _46_outColor;
+if (_45_t.x < 0.0) {
+_46_outColor = uleftBorderColor_S1_c0_c0;
+} else if (_45_t.x > 1.0) {
+_46_outColor = urightBorderColor_S1_c0_c0;
+} else {
+highp vec2 _48_tmp_1_coords = vec2(_45_t.x, 0.0);
+mediump float _49_t = _48_tmp_1_coords.x;
+highp vec4 _50_s;
+highp vec4 _51_b;
+if (_49_t < uthreshold_S1_c0_c0_c0_c0) {
+_50_s = uscale_S1_c0_c0_c0_c0[0];
+_51_b = ubias_S1_c0_c0_c0_c0[0];
+} else {
+_50_s = uscale_S1_c0_c0_c0_c0[1];
+_51_b = ubias_S1_c0_c0_c0_c0[1];
+}
+highp vec4 _52_color = _49_t * _50_s + _51_b;
+_52_color.xyz *= _52_color.w;
+_46_outColor = _52_color;
+}
+_41_input = _46_outColor;
+mediump vec4 _54_color = _41_input;
+mediump float _55_value = texture(uTextureSampler_0_S1, mat3x2(umatrix_S1_c1) * vec3(sk_FragCoord.xy, 1.0), -0.475).x - 0.5;
+mediump vec4 output_S1 = vec4(clamp(_54_color.xyz + _55_value * urange_S1, 0.0, _54_color.w), _54_color.w);
+{
+sk_FragColor = output_S1 * outputCoverage_S0;
+}
+}
+
+
+Errors:
+link failed but did not provide an info log
+[1110/153605.919:ERROR:gpu\command_buffer\service\shared_context_state.cc:1298] SharedContextState lost due to GL_OUT_OF_MEMORY
+[1110/153605.945:ERROR:components\viz\service\gl\exit_code.cc:13] Restarting GPU process due to unrecoverable error. Context was lost.
+[1110/153625.997:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/153626.001:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1110/153626.001:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:254] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[1119/064052.937:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064052.943:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 1 time(s)
+[1119/064053.008:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064053.008:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 2 time(s)
+[1119/064053.107:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064053.107:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 3 time(s)
+[1119/064053.163:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064053.163:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 4 time(s)
+[1119/064053.221:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064053.221:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 5 time(s)
+[1119/064053.269:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064053.269:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 6 time(s)
+[1119/064053.270:FATAL:content\browser\gpu\gpu_data_manager_impl_private.cc:417] GPU process isn't usable. Goodbye.
+[1119/064116.648:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064116.649:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 1 time(s)
+[1119/064116.709:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064116.709:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 2 time(s)
+[1119/064116.766:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064116.766:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 3 time(s)
+[1119/064116.850:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064116.850:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 4 time(s)
+[1119/064144.726:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064144.726:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 1 time(s)
+[1119/064144.783:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064144.783:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 2 time(s)
+[1119/064144.874:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064144.874:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 3 time(s)
+[1119/064144.918:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064144.918:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 4 time(s)
+[1119/064144.995:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064144.995:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 5 time(s)
+[1119/064145.053:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064145.054:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 6 time(s)
+[1119/064145.054:FATAL:content\browser\gpu\gpu_data_manager_impl_private.cc:417] GPU process isn't usable. Goodbye.
+[1119/064300.470:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064300.471:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 1 time(s)
+[1119/064300.518:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064300.519:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 2 time(s)
+[1119/064300.565:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064300.565:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 3 time(s)
+[1119/064300.607:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064300.608:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 4 time(s)
+[1119/064300.649:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064300.649:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 5 time(s)
+[1119/064300.685:ERROR:content\browser\gpu\gpu_process_host.cc:1054] GPU process exited unexpectedly: exit_code=-1073741515
+[1119/064300.685:WARNING:content\browser\gpu\gpu_process_host.cc:1506] The GPU process has crashed 6 time(s)
+[1119/064300.685:FATAL:content\browser\gpu\gpu_data_manager_impl_private.cc:417] GPU process isn't usable. Goodbye.

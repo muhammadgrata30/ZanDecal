@@ -35,13 +35,25 @@ export function RacingNavbar({ themeOverride, sectionBase }: RacingNavbarProps =
   },[]);
 
   useEffect(() => {
-    const hero = document.getElementById("beranda");
-    if (!hero) return;
-    const observer = new IntersectionObserver(([entry]) => setOverHero(entry.isIntersecting), {
-      rootMargin: "-76px 0px 0px 0px",
-    });
-    observer.observe(hero);
-    return () => observer.disconnect();
+    const updateOverHero = () => {
+      const exitP = parseFloat(document.documentElement.style.getPropertyValue("--hero-exit-p") || "0") || 0;
+      const material = document.getElementById("material");
+      if (material) {
+        const pastPin = window.scrollY > window.innerHeight * 0.45;
+        setOverHero(exitP < 0.45 && !pastPin && material.getBoundingClientRect().top > window.innerHeight * 0.45);
+      } else {
+        const hero = document.getElementById("beranda");
+        if (!hero) { setOverHero(false); return; }
+        setOverHero(hero.getBoundingClientRect().bottom > 88);
+      }
+    };
+    updateOverHero();
+    window.addEventListener("scroll", updateOverHero, { passive: true });
+    window.addEventListener("resize", updateOverHero, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", updateOverHero);
+      window.removeEventListener("resize", updateOverHero);
+    };
   }, []);
 
   useEffect(() => {

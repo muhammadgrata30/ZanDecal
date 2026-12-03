@@ -13,22 +13,34 @@ export function GentleScroll() {
     let instance: Lenis | undefined;
     let disposed = false;
     let generation = 0;
+    let detachTicker: (() => void) | undefined;
     async function sync() {
       const current = ++generation;
+      detachTicker?.(); detachTicker = undefined;
       instance?.destroy(); instance = undefined;
       if (disposed || !fine.matches || reduced.matches || document.hidden || document.documentElement.classList.contains("zan-intro-locked")) return;
-      const { default: Lenis } = await import("lenis");
+      const [{ default: Lenis }, { gsap }, { ScrollTrigger }] = await Promise.all([
+        import("lenis"),
+        import("gsap"),
+        import("gsap/ScrollTrigger"),
+      ]);
       if (disposed || current !== generation) return;
+      gsap.registerPlugin(ScrollTrigger);
       instance = new Lenis({
-        autoRaf: true,
-        lerp: 0.075,
-        wheelMultiplier: 0.7,
+        autoRaf: false,
+        lerp: 0.085,
+        wheelMultiplier: 0.9,
         smoothWheel: true,
         syncTouch: false,
         allowNestedScroll: true,
         anchors: { offset: -88 },
         prevent: element => Boolean(element.closest('input,textarea,select,[contenteditable="true"],dialog,[data-native-scroll],[data-material-scroll],[data-lenis-prevent]')),
       });
+      instance.on("scroll", ScrollTrigger.update);
+      const tick = (time: number) => { instance?.raf(time * 1000); };
+      gsap.ticker.add(tick);
+      gsap.ticker.lagSmoothing(0);
+      detachTicker = () => { gsap.ticker.remove(tick); };
     }
     const refresh = () => { void sync(); };
     const navigate=(event:Event)=>{
@@ -45,6 +57,7 @@ export function GentleScroll() {
     window.addEventListener("zan-scroll-to",navigate);
     return () => {
       disposed = true; generation++;
+      detachTicker?.();
       instance?.destroy();
       fine.removeEventListener("change", refresh);
       reduced.removeEventListener("change", refresh);

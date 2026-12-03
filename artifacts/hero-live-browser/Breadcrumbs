@@ -1,0 +1,73 @@
+13:23:27 Memory Pressure: Moderate
+13:23:36 Tab1 StartNav16 #typed
+13:23:37 Tab1 FinishNav16
+13:23:37 Tab1 PageLoad
+13:23:37 Tab1 StartNav17 #renderer-script #link
+13:23:37 Tab1 FinishNav17
+13:23:37 Memory Pressure: Moderate
+13:23:41 Tab1 StartNav18 #typed
+13:23:42 Tab1 FinishNav18
+13:23:42 Tab1 PageLoad
+13:23:42 Tab1 StartNav19 #renderer-script #link
+13:23:42 Tab1 FinishNav19
+13:23:46 Tab1 StartNav20 #typed
+13:23:47 Tab1 FinishNav20
+13:23:47 Tab1 PageLoad
+13:23:47 Tab1 StartNav21 #renderer-script #link
+13:23:47 Tab1 FinishNav21
+13:23:47 Memory Pressure: Moderate
+13:23:51 Tab1 StartNav22 #typed
+13:23:51 Tab1 FinishNav22
+13:23:51 Tab1 PageLoad
+13:23:52 Tab1 StartNav23 #renderer-script #link
+13:23:52 Tab1 FinishNav23
+13:23:57 Memory Pressure: Moderate
+13:24:07 Memory Pressure: Moderate
+13:24:10 Tab1 StartNav24 #renderer-script #link
+13:24:10 Tab1 FinishNav24
+13:24:17 Memory Pressure: Moderate
+13:24:27 Memory Pressure: None
+13:24:28 Tab1 StartNav25 #typed
+13:24:29 Widget Closed: TranslateBubbleView
+13:24:29 Tab1 FinishNav25
+13:24:29 Tab1 PageLoad
+13:24:29 Tab1 StartNav26 #renderer-script #link
+13:24:29 Tab1 FinishNav26
+13:24:32 Memory Pressure: Moderate
+13:24:36 Tab1 StartNav27 #typed
+13:24:36 Tab1 FinishNav27
+13:24:36 Tab1 PageLoad
+13:24:36 Tab1 StartNav28 #renderer-script #link
+13:24:36 Tab1 FinishNav28
+13:24:42 Memory Pressure: Moderate
+13:24:42 Tab1 StartNav29 #typed
+13:24:43 Tab1 FinishNav29
+13:24:43 Tab1 PageLoad
+13:24:43 Tab1 StartNav30 #renderer-script #link
+13:24:43 Tab1 FinishNav30
+13:24:49 Tab1 StartNav31 #typed
+13:24:50 Tab1 FinishNav31
+13:24:50 Tab1 PageLoad
+13:24:50 Tab1 StartNav32 #renderer-script #link
+13:24:50 Tab1 FinishNav32
+13:24:52 Memory Pressure: Moderate
+13:24:57 Tab1 StartNav33 #typed
+13:24:57 Tab1 FinishNav33
+13:24:57 Tab1 PageLoad
+13:24:57 Tab1 StartNav34 #renderer-script #link
+13:24:57 Tab1 FinishNav34
+13:25:02 Memory Pressure: Moderate
+13:25:07 Tab1 StartNav35 #renderer-script #link
+13:25:07 Tab1 FinishNav35
+13:25:12 Memory Pressure: Moderate
+13:25:17 Tab1 StartNav36 #typed
+13:25:17 Widget Closed: TranslateBubbleView
+13:25:17 Tab1 FinishNav36
+13:25:17 Tab1 PageLoad
+13:25:17 Tab1 StartNav37 #renderer-script #link
+13:25:17 Tab1 FinishNav37
+13:25:22 Memory Pressure: Moderate
+13:25:32 Memory Pressure: Moderate
+13:25:34 Browser1 Close Tab1 at 0
+13:25:35 Widget Closed: BrowserWidget
+13:25:35 Shutdown

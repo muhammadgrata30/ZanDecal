@@ -69,7 +69,7 @@
         "Wrapping panel bodi",
         "Aksen hitam pada detail kendaraan"
       ],
-      "mediaSrc": "/images/gallery-ferrari-magenta.png",
+      "mediaSrc": "/images/gallery-ferrari-magenta-studio.jpg",
       "posterSrc": ""
     },
     {
@@ -87,7 +87,7 @@
         "Wrapping panel pickup",
         "Grafis sky blue pada sisi bodi"
       ],
-      "mediaSrc": "/images/gallery-raptor-black.png",
+      "mediaSrc": "/images/gallery-raptor-black-studio.jpg",
       "posterSrc": ""
     },
     {
@@ -105,7 +105,7 @@
         "Custom decal panel tangki",
         "Aksen lavender pada panel hitam"
       ],
-      "mediaSrc": "/images/gallery-ktm-black.png",
+      "mediaSrc": "/images/gallery-ktm-black-studio.jpg",
       "posterSrc": ""
     },
     {
@@ -123,7 +123,43 @@
         "Custom livery fairing",
         "Striping soft pink"
       ],
-      "mediaSrc": "/images/gallery-yamaha-r1-blue.png",
+      "mediaSrc": "/images/gallery-yamaha-r1-blue-studio.jpg",
+      "posterSrc": ""
+    },
+    {
+      "id": 5,
+      "title": "Rolls-Royce Spectre / Satin Obsidian",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "mediaType": "photo",
+      "materialBrand": "Premium Cast Vinyl",
+      "finishType": "Satin Obsidian & Lavender Coachline",
+      "gradient": "",
+      "vehicleModel": "Rolls-Royce Spectre",
+      "description": "Full body wrap satin obsidian black dengan garis coachline brushed lavender-silver khas atelier.",
+      "transformationHighlights": [
+        "Full body satin obsidian wrap",
+        "Presisi coachline lavender-silver"
+      ],
+      "mediaSrc": "/images/gallery-rolls-royce-obsidian-studio.jpg",
+      "posterSrc": ""
+    },
+    {
+      "id": 6,
+      "title": "Honda RC213V / Repsol #93 Edition",
+      "category": "motor",
+      "categoryLabel": "Motor",
+      "mediaType": "photo",
+      "materialBrand": "Track Cast Vinyl",
+      "finishType": "Gloss Racing Livery",
+      "gradient": "",
+      "vehicleModel": "Honda RC213V Marc Márquez #93",
+      "description": "Livery balap Repsol Honda #93 ikonik dengan akurasi potongan panel aero dan nomor start sirkuit.",
+      "transformationHighlights": [
+        "Full fairing livery Repsol #93",
+        "Detail winglet karbon & nomor balap"
+      ],
+      "mediaSrc": "/images/gallery-repsol-honda-93-studio.jpg",
       "posterSrc": ""
     }
   ],

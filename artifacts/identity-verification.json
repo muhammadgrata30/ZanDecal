@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "desktop": {
+      "heading": "BUKAN SEKADAR MOTOR.",
+      "canvas": 1433,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 2
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 174,
+        "width": 351,
+        "height": 165.0625,
+        "top": 174,
+        "right": 374.390625,
+        "bottom": 339.0625,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS"
+  }
+]

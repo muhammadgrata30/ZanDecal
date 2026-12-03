@@ -1,0 +1,76 @@
+[
+  {
+    "option": 1,
+    "mobile": false,
+    "width": 1440,
+    "scrollWidth": 1433,
+    "heading": "CUT TO STAND OUT.",
+    "headingBounds": {
+      "x": 57.3125,
+      "y": 209.78958129882812,
+      "right": 673.5,
+      "bottom": 575.43017578125
+    },
+    "fallback": false,
+    "webGLDraws": 194,
+    "pausedDrawDelta": 0,
+    "errors": []
+  },
+  {
+    "option": 2,
+    "mobile": false,
+    "width": 1440,
+    "scrollWidth": 1433,
+    "heading": "BUKAN BAWAAN.",
+    "headingBounds": {
+      "x": 57.3125,
+      "y": 528.90625,
+      "right": 808.515625,
+      "bottom": 810
+    },
+    "fallback": false,
+    "webGLDraws": 84,
+    "pausedDrawDelta": 0,
+    "offscreenDrawDelta": 0,
+    "errors": []
+  },
+  {
+    "option": 1,
+    "mobile": true,
+    "width": 390,
+    "scrollWidth": 390,
+    "heading": "CUT TO STAND OUT.",
+    "headingBounds": {
+      "x": 23.390625,
+      "y": 130.5,
+      "right": 366.578125,
+      "bottom": 329.359375
+    },
+    "fallback": false,
+    "webGLDraws": 250,
+    "pausedDrawDelta": 0,
+    "errors": []
+  },
+  {
+    "option": 2,
+    "mobile": true,
+    "width": 390,
+    "scrollWidth": 390,
+    "heading": "BUKAN BAWAAN.",
+    "headingBounds": {
+      "x": 23.390625,
+      "y": 528.5625,
+      "right": 294.09375,
+      "bottom": 654.5
+    },
+    "fallback": false,
+    "webGLDraws": 144,
+    "pausedDrawDelta": 0,
+    "offscreenDrawDelta": 0,
+    "errors": []
+  },
+  {
+    "reducedMotion": true,
+    "headingVisible": true
+  }
+]

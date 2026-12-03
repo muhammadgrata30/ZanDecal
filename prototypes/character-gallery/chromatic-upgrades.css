@@ -1,0 +1,67 @@
+@font-face{font-family:ArchivoProject;src:url('/assets/archivo-project.ttf');font-weight:900;font-display:swap}
+@font-face{font-family:ChivoProject;src:url('/assets/chivo-project.ttf');font-weight:400;font-display:swap}
+@font-face{font-family:ChivoProject;src:url('/assets/chivo-project-600.ttf');font-weight:600;font-display:swap}
+body,button{font-family:ChivoProject,Arial,sans-serif}h1,h2{font-family:ArchivoProject,Arial,sans-serif!important;font-weight:900!important}
+.brand{font-family:ArchivoProject,Arial,sans-serif;font-size:25px}.preview-bar{padding-inline:4%}.preview-bar .brand span{display:none}
+.direction-4 .duo-scroll{height:540vh}.direction-4 .duo-stage{min-height:620px}
+.direction-4 .gallery-heading{left:5%;right:5%;top:45px;width:auto;height:auto;z-index:5}
+.direction-4 .gallery-heading h1{margin:0;font-size:clamp(65px,8.6vw,145px);line-height:.95;letter-spacing:-.04em}
+.direction-4 .duo-frame{inset:110px 0 120px;overflow:hidden;border:0;border-radius:0;background:transparent;z-index:2;aspect-ratio:auto;height:auto;mix-blend-mode:multiply;mask-image:linear-gradient(to right,transparent,black 10%,black 90%,transparent)}
+.direction-4 .duo-photos{height:100%;background:transparent;overflow:visible;mix-blend-mode:multiply}
+.direction-4 .duo-photo,.direction-4 .duo-photo:last-child{background:transparent;border:0;border-radius:0;box-shadow:none}
+.direction-4 .duo-photo>img,.direction-4 .duo-photo:first-child>img,.direction-4 .duo-photo:last-child>img{position:absolute;inset:0;margin:auto;width:100%;height:auto;max-height:100%;object-fit:contain;mix-blend-mode:multiply;max-width:none;mask-image:linear-gradient(to bottom,transparent,black 12%,black 80%,transparent);}
+.direction-4 .duo-captions{left:5%;right:25%;top:auto;bottom:55px;height:55px;border:0;padding:0;z-index:6}
+.direction-4 .duo-caption{padding:0;border:0;display:flex;align-items:center}
+.direction-4 .duo-caption h2{font-size:clamp(24px,3vw,44px);letter-spacing:-.025em;line-height:1.1}
+.direction-4 .stage-footer{left:auto;right:5%;bottom:58px;width:auto;height:auto}
+.direction-4 .all-works{background:#17131e;color:#fff;border:0;padding:17px 24px;gap:30px;font-size:14px;border-radius:0;min-height:50px}
+.direction-4 .all-works img{filter:invert(1)!important}
+html[data-upgrade="2"] .gallery-heading{text-align:center;top:40px}
+html[data-upgrade="2"] .duo-frame{inset:130px 0 130px}
+html[data-upgrade="3"] .gallery-heading{left:5%;top:50px;width:32%}
+html[data-upgrade="3"] .gallery-heading h1{font-size:clamp(70px,9vw,140px);max-width:420px;line-height:.9}
+html[data-upgrade="3"] .duo-frame{inset:70px 0 130px 25%}
+.static-gallery .duo-scroll{height:auto}.direction-4.static-gallery .duo-stage{padding:180px 5% 120px}.direction-4.static-gallery .duo-frame{position:relative;inset:auto!important;height:auto!important;background:transparent}
+.direction-4.static-gallery .duo-captions{position:relative;inset:auto!important;height:auto}.static-gallery .duo-caption{padding-bottom:18px}
+@media(max-width:760px){.preview-bar{padding-inline:15px;gap:14px}.preview-bar nav{gap:18px}.theme-toggle{padding:6px 8px}
+.direction-4 .duo-stage{min-height:600px}.direction-4 .duo-scroll{height:490vh}
+.direction-4 .gallery-heading,html[data-upgrade="2"] .gallery-heading,html[data-upgrade="3"] .gallery-heading{top:45px;left:5%;right:5%;width:auto;text-align:left}
+.direction-4 .gallery-heading h1,html[data-upgrade="3"] .gallery-heading h1{font-size:72px;max-width:340px;line-height:.9}
+.direction-4 .duo-frame,html[data-upgrade="2"] .duo-frame,html[data-upgrade="3"] .duo-frame{inset:155px -18% 180px;height:auto;aspect-ratio:auto}
+.direction-4 .duo-captions{left:5%;right:5%;bottom:127px;height:55px}
+.direction-4 .duo-caption h2{font-size:30px;max-width:340px}
+.direction-4 .stage-footer{left:5%;right:auto;bottom:50px}
+.direction-4 .all-works{padding:15px 22px;font-size:13px;gap:35px}
+}
+@media(prefers-reduced-motion:reduce){.direction-4.static-gallery .duo-scroll{height:auto}}
+/* Gallery Rail: larger subject, layered vehicle typography, direct chapter navigation. */
+html[data-upgrade="3"] .gallery-heading{top:62px;width:34%;pointer-events:none}
+html[data-upgrade="3"] .gallery-heading h1{font-size:clamp(80px,10.2vw,165px);line-height:.84;letter-spacing:-.045em;max-width:none}
+html[data-upgrade="3"] .gallery-heading h1 span{display:block}
+html[data-upgrade="3"] .duo-frame{inset:30px -4% 105px 21%;mask-image:linear-gradient(to right,transparent,black 12%,black 92%,transparent)}
+html[data-upgrade="3"] .duo-stage .duo-photo>img{translate:var(--pointer-x,0px) var(--pointer-y,0px);transition:translate 1.2s cubic-bezier(.2,.7,.2,1)}
+.rail-words{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;color:#17131e;opacity:.065}
+.rail-word{position:absolute;left:4%;bottom:125px;font:900 clamp(180px,26.5vw,430px)/.78 ArchivoProject,Arial,sans-serif;letter-spacing:-.045em;white-space:nowrap}
+.rail-navigation{position:absolute;left:5%;top:53%;z-index:7;display:flex;flex-direction:column;gap:17px;align-items:flex-start}
+.rail-navigation button{position:relative;font-size:16px;font-weight:600;opacity:.35;padding:8px 0;transition:opacity .5s,translate .6s}
+.rail-navigation button[aria-pressed=true]{opacity:1;translate:10px 0}
+.rail-navigation button:before{content:'';position:absolute;left:-15px;top:50%;width:5px;height:5px;background:currentColor;border-radius:50%;opacity:0;transition:opacity .4s}
+.rail-navigation button[aria-pressed=true]:before{opacity:1}
+html[data-upgrade="3"] .all-works{transition:background .3s,translate .4s}
+html[data-upgrade="3"] .all-works:hover{background:#30273c;translate:0 -3px}
+html[data-upgrade="3"] .all-works img{transition:transform .4s}
+html[data-upgrade="3"] .all-works:hover img{transform:translate(3px,-3px)}
+.static-gallery .rail-words,.static-gallery .rail-navigation{display:none}
+@media(max-width:760px){
+ html[data-upgrade="3"] .gallery-heading{top:42px;width:auto}
+ html[data-upgrade="3"] .gallery-heading h1{font-size:82px;max-width:350px;line-height:.84}
+ html[data-upgrade="3"] .duo-frame{inset:145px -25% 165px -25%}
+ .rail-word{font-size:38vw;left:3%;bottom:220px}
+ .rail-navigation{top:auto;bottom:207px;left:5%;right:5%;flex-direction:row;gap:25px}
+ .rail-navigation button{font-size:14px;padding:8px 0}
+ .rail-navigation button[aria-pressed=true]{translate:0 -2px}
+ .rail-navigation button:before{left:0;top:auto;bottom:0;width:100%;height:2px;border-radius:0}
+ html[data-upgrade="3"] .duo-captions{bottom:132px}
+ html[data-upgrade="3"] .duo-caption h2{font-size:29px}
+}
+@media(prefers-reduced-motion:reduce){html[data-upgrade="3"] .duo-stage .duo-photo>img{translate:0 0;transition:none}.rail-navigation button,.all-works{transition:none}}

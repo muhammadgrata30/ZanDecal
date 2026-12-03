@@ -1,0 +1,72 @@
+.ar-opt-root{min-height:100svh;background:var(--story-background);color:var(--story-ink);font-family:var(--font-chivo),Arial,sans-serif;padding-top:96px;padding-bottom:104px}
+.ar-opt-head{max-width:1400px;margin:0 auto;padding:36px 5% 28px;border-bottom:1px solid var(--border-strong);display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px}
+.ar-opt-kicker{display:block;font:10px/1.4 var(--font-geist-mono),monospace;letter-spacing:.2em;text-transform:uppercase;color:#a18cd1;margin-bottom:12px}
+.ar-opt-title{font:900 clamp(44px,7vw,104px)/.88 var(--font-archivo),Arial,sans-serif;letter-spacing:-.035em;text-transform:uppercase;margin:0}
+.ar-opt-title em{font-family:var(--font-editorial),Georgia,serif;font-style:italic;font-weight:400;text-transform:lowercase;color:#a18cd1}
+.ar-opt-toolbar{max-width:1400px;margin:0 auto;padding:14px 5%;border-bottom:1px solid var(--border-strong);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.ar-opt-filters{display:flex;flex-wrap:wrap;gap:6px}
+.ar-opt-filters button{padding:9px 16px;font:11px/1 var(--font-geist-mono),monospace;text-transform:uppercase;letter-spacing:.08em;border:1px solid var(--border-strong);background:transparent;color:var(--story-ink);cursor:pointer;transition:background .2s,color .2s}
+.ar-opt-filters button[aria-pressed=true]{background:var(--story-ink);color:var(--story-background);border-color:var(--story-ink)}
+.ar-opt-search{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border-strong);padding-bottom:4px}
+.ar-opt-search input{background:transparent;border:0;outline:none;color:var(--story-ink);font:12px var(--font-chivo),Arial,sans-serif;width:210px}
+
+/* Opsi 1: Horizontal Filmstrip */
+.ar-h-wrap{position:relative;height:calc(100svh - 96px);min-height:540px;overflow:hidden;display:flex;align-items:center}
+.ar-h-track{display:flex;gap:36px;padding:0 5%;will-change:transform}
+.ar-h-card{flex:0 0 clamp(300px,42vw,580px);text-align:left;background:none;border:0;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:14px}
+.ar-h-media{position:relative;aspect-ratio:16/10;width:100%;overflow:hidden;background:#17131e;border:1px solid var(--border-strong)}
+.ar-h-media img,.ar-h-media video{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.ar-h-card:hover .ar-h-media img{transform:scale(1.04)}
+.ar-h-meta{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--border-strong);padding-bottom:12px}
+.ar-h-meta strong{font:900 clamp(22px,2.4vw,34px)/1 var(--font-archivo),Arial,sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+.ar-h-meta span{font:10px var(--font-geist-mono),monospace;color:var(--story-muted)}
+
+/* Opsi 2: Sticky Split-Index */
+.ar-split{max-width:1400px;margin:0 auto;padding:0 5%;display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:start}
+.ar-split-stage{position:sticky;top:112px;padding:32px 0}
+.ar-split-frame{position:relative;aspect-ratio:4/3;width:100%;overflow:hidden;border:1px solid var(--border-strong);background:#17131e}
+.ar-split-frame img,.ar-split-frame video{width:100%;height:100%;object-fit:cover}
+.ar-split-caption{display:flex;justify-content:space-between;padding-top:14px;font:11px var(--font-geist-mono),monospace;color:var(--story-muted)}
+.ar-split-list{divide-y:1px solid var(--border-strong)}
+.ar-split-row{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--border-strong);padding:34px 0;color:inherit;cursor:pointer;display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:18px;transition:padding-left .25s ease}
+.ar-split-row[data-active=true]{padding-left:14px}
+.ar-split-row[data-active=true] h3{color:#a18cd1}
+.ar-split-num{font:11px var(--font-geist-mono),monospace;color:var(--story-muted)}
+.ar-split-row h3{font:900 clamp(26px,3.2vw,46px)/.96 var(--font-archivo),Arial,sans-serif;text-transform:uppercase;margin:0;transition:color .2s}
+.ar-split-row small{display:block;font-size:12px;color:var(--story-muted);margin-top:6px}
+
+/* Opsi 3: Monolith Stack */
+.ar-mono-stack{max-width:1400px;margin:0 auto;padding:36px 5%;display:grid;gap:48px}
+.ar-mono-plate{border:1px solid var(--border-strong);background:var(--story-background);cursor:pointer;text-align:left;color:inherit;padding:0;overflow:hidden;will-change:transform,opacity}
+.ar-mono-bar{display:flex;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--border-strong);font:10px var(--font-geist-mono),monospace;letter-spacing:.14em;text-transform:uppercase}
+.ar-mono-media{position:relative;aspect-ratio:21/9;width:100%;overflow:hidden;background:#17131e}
+.ar-mono-media img,.ar-mono-media video{width:100%;height:100%;object-fit:cover}
+.ar-mono-foot{display:flex;justify-content:space-between;align-items:center;padding:22px 20px;border-top:1px solid var(--border-strong)}
+.ar-mono-foot h3{font:900 clamp(28px,4vw,56px)/.95 var(--font-archivo),Arial,sans-serif;text-transform:uppercase;margin:0}
+
+/* Opsi 4: Parallax Contact Sheet */
+.ar-sheet{max-width:1400px;margin:0 auto;padding:48px 5%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:start}
+.ar-sheet-col{display:grid;gap:36px;will-change:transform}
+.ar-sheet-card{text-align:left;background:none;border:0;padding:0;color:inherit;cursor:pointer}
+.ar-sheet-media{position:relative;aspect-ratio:4/5;width:100%;overflow:hidden;border:1px solid var(--border-strong);background:#17131e}
+.ar-sheet-media img,.ar-sheet-media video{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.ar-sheet-card:hover .ar-sheet-media img{transform:scale(1.05)}
+.ar-sheet-info{padding:12px 0;border-bottom:1px solid var(--border-strong);display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.ar-sheet-info strong{font:900 22px/1.05 var(--font-archivo),Arial,sans-serif;text-transform:uppercase}
+.ar-sheet-info span{font:10px var(--font-geist-mono),monospace;color:var(--story-muted)}
+
+/* Opsi 5: Kinetic Type & Floating Lens */
+.ar-type-list{max-width:1400px;margin:0 auto;padding:12px 5% 60px}
+.ar-type-row{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--border-strong);padding:28px 0;color:inherit;cursor:pointer;display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:20px;transition:background .2s}
+.ar-type-row:hover{background:color-mix(in srgb,#a18cd1 8%,transparent)}
+.ar-type-row h3{font:900 clamp(30px,5.2vw,74px)/.9 var(--font-archivo),Arial,sans-serif;text-transform:uppercase;letter-spacing:-.03em;margin:0}
+.ar-type-row:hover h3{color:#a18cd1}
+.ar-lens{position:fixed;z-index:45;width:300px;aspect-ratio:4/3;pointer-events:none;border:1px solid #a18cd1;background:#17131e;overflow:hidden;transform:translate(-50%,-50%);box-shadow:0 24px 48px rgba(0,0,0,.45)}
+.ar-lens img,.ar-lens video{width:100%;height:100%;object-fit:cover}
+
+@media(max-width:900px){
+ .ar-split{grid-template-columns:1fr}.ar-split-stage{position:relative;top:0}
+ .ar-sheet{grid-template-columns:1fr}
+ .ar-mono-media{aspect-ratio:16/10}
+ .ar-lens{display:none}
+}

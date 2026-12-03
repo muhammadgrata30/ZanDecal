@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDown, ArrowUpRight, Menu, Pause, Play, RotateCcw, X } from "lucide-react";
@@ -34,9 +34,9 @@ function Contours({ id }: { id: number }) {
           const y = h * .49 + Math.sin(t) * h * (.26 * r + Math.cos(t * 2) * .04);
           if (!j) ctx.moveTo(x, y); else ctx.lineTo(x, y);
         }
-        ctx.closePath(); ctx.strokeStyle = i % 6 === 0 ? "#ff9a9e" : "#398eaf"; ctx.globalAlpha = id === 3 ? .13 : i % 6 === 0 ? .7 : .2; ctx.lineWidth = i % 6 === 0 ? 1.25 : .65; ctx.stroke();
+        ctx.closePath(); ctx.strokeStyle = id === 2 ? (i % 6 === 0 ? "#a18cd1" : "rgba(161,140,209,0.45)") : (i % 6 === 0 ? "#ff9a9e" : "#398eaf"); ctx.globalAlpha = id === 3 ? .13 : id === 2 ? (i % 6 === 0 ? .45 : .16) : (i % 6 === 0 ? .7 : .2); ctx.lineWidth = i % 6 === 0 ? 1.25 : .65; ctx.stroke();
       }
-      ctx.globalAlpha = .3; ctx.strokeStyle = "#398eaf"; ctx.lineWidth = 1;
+      ctx.globalAlpha = id === 2 ? .22 : .3; ctx.strokeStyle = id === 2 ? "#a18cd1" : "#398eaf"; ctx.lineWidth = 1;
       for (let x = 30; x < w; x += 110) for (let y = 30; y < h; y += 110) { ctx.beginPath(); ctx.moveTo(x - 3, y); ctx.lineTo(x + 3, y); ctx.moveTo(x, y - 3); ctx.lineTo(x, y + 3); ctx.stroke(); }
     };
     draw(); const observer = new ResizeObserver(draw); observer.observe(node);
@@ -94,26 +94,38 @@ export function EditionPreview({ edition, production = false }: { edition: Editi
     document.addEventListener("visibilitychange", visibility);
     return () => { observer.disconnect(); document.removeEventListener("visibilitychange", visibility); };
   }, []);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const node = root.current;
     if (!production || !node) return;
     if (staticMode) return;
     const previousRestoration = history.scrollRestoration;
     history.scrollRestoration = "manual";
-    const sectionId = decodeURIComponent(location.hash.slice(1));
+    const returnSection = sessionStorage.getItem("zan-return-section");
+    const savedScroll = Number(sessionStorage.getItem("zan-return-scroll") || "0");
+    const sectionId = decodeURIComponent(location.hash.slice(1)) || returnSection || "";
     let arrivalFrame = 0;
     let arrivalObserver: ResizeObserver | undefined;
     let arrivalTimer: ReturnType<typeof setTimeout> | undefined;
     if (sectionId && sectionId !== 'beranda') {
+      if (savedScroll > 0) {
+        window.scrollTo({ top: savedScroll, behavior: "instant" });
+      }
       const arrive = () => {
         cancelAnimationFrame(arrivalFrame);
         arrivalFrame = requestAnimationFrame(() => navigateToSection(sectionId));
       };
-      arrive();
-      // Pinned scenes can finish measuring after the route has mounted.
-      arrivalObserver = new ResizeObserver(arrive);
+      if (!savedScroll) arrive();
+      // Settle once layout/images finish measuring, then clear saved return markers.
+      arrivalObserver = new ResizeObserver(() => {
+        if (savedScroll > 0) window.scrollTo({ top: savedScroll, behavior: "instant" });
+        else arrive();
+      });
       arrivalObserver.observe(document.body);
-      arrivalTimer = setTimeout(() => arrivalObserver?.disconnect(), 2000);
+      arrivalTimer = setTimeout(() => {
+        arrivalObserver?.disconnect();
+        sessionStorage.removeItem("zan-return-section");
+        sessionStorage.removeItem("zan-return-scroll");
+      }, 1200);
     } else window.scrollTo({ top: 0, behavior: "instant" });
     const original = node.querySelector(".he-original-apply");
     if (!original) return;
@@ -128,9 +140,9 @@ export function EditionPreview({ edition, production = false }: { edition: Editi
   const Root = production ? "section" : "main";
   return <Root id="beranda" ref={root} aria-labelledby={production ? "home-hero-title" : undefined} className={`he-preview he-edition-${edition.id} he-${dark ? "dark" : "light"}${production ? " he-production" : ""}${production && (introDone || staticMode) ? " he-intro-done" : ""}${paused ? " he-paused" : ""}${reveal ? " he-reveal" : ""}${staticMode ? " he-static" : ""}`} style={{ "--film": edition.film } as CSSProperties}>
     <div className="he-art" aria-hidden="true">
-      {(edition.id === 1 || edition.id === 3) && <Contours id={edition.id} />}
+      {(edition.id === 1 || edition.id === 2 || edition.id === 3) && <Contours id={edition.id} />}
       {edition.id === 1 && <><div className="he-outline-sign">ZAN</div><div className="he-blueprint-edge" /></>}
-      {edition.id === 2 && <><Image className="he-lacquer-photo" src="/images/hero-wallpapers/wp-1-iridescent-carbon.jpg" alt="" fill sizes="100vw" loading="eager" unoptimized /><div className="he-light-blade he-light-blade-one" /><div className="he-light-blade he-light-blade-two" /><div className="he-night-word">SURFACE.</div></>}
+      {edition.id === 2 && <><Image className="he-lacquer-photo" src="/images/hero-wallpapers/wp-1-iridescent-carbon.jpg" alt="" fill sizes="100vw" loading="eager" unoptimized /><div className="he-night-word">SURFACE.</div></>}
       {edition.id === 3 && <><div className="he-proof-block" /><div className="he-proof-strip"><span>ZAN DECAL — CUT DIFFERENT — ZAN DECAL — CUT DIFFERENT —</span></div><div className="he-proof-registration"><i /><i /><i /><i /></div></>}
       {edition.id === 4 && <><div className="he-roll-photo"><Image src="/design-preview/hero-editions/rolls.webp" alt="" fill sizes="(max-width:760px) 100vw, 65vw" unoptimized /></div><div className="he-soft-line" /><span className="he-material-word">Material matters.</span></>}
       {edition.id === 5 && <><div className="he-bureau-field"><Image src="/design-preview/hero-editions/wordmark.webp" alt="" fill sizes="70vw" unoptimized /></div><div className="he-bureau-tracks" /><div className="he-bureau-cut" /></>}
@@ -139,11 +151,11 @@ export function EditionPreview({ edition, production = false }: { edition: Editi
       <nav className={menu ? "he-nav-links he-menu-open" : "he-nav-links"} aria-label="Navigasi utama"><Link href="/#material" prefetch={false}>Material</Link><Link href="/#3d-studio" prefetch={false}>3D Studio</Link><Link href="/#custom-sticker" prefetch={false}>Custom Sticker</Link><Link href="/#galeri" prefetch={false}>Galeri</Link><Link href="/#cara-order" prefetch={false}>Cara Order</Link></nav>
       <div className="he-nav-actions"><div className="he-theme" role="group" aria-label="Tema mockup"><button onClick={() => setDark(false)} aria-pressed={!dark}>Light</button><button onClick={() => setDark(true)} aria-pressed={dark}>Dark</button></div><Link className="he-nav-cta" href="/#konsultasi" prefetch={false}>Konsultasi <ArrowUpRight size={18} /></Link><button className="he-menu-button" onClick={() => setMenu(value => !value)} aria-label={menu ? "Tutup menu" : "Buka menu"} aria-expanded={menu}>{menu ? <X size={22} /> : <Menu size={22} />}</button></div>
     </header>)}
-    <div className="he-kicker"><span>DECAL & AUTOMOTIVE WRAPPING</span><span>Designed around you.</span></div>
+    {edition.id !== 2 && <div className="he-kicker"><span>DECAL & AUTOMOTIVE WRAPPING</span><span>Designed around you.</span></div>}
     <div className="he-headline"><h1 id={production ? "home-hero-title" : undefined} aria-label="CUT TO STAND OUT."><span className="he-line he-line-one"><span>{edition.line1}</span></span><span className="he-line he-line-two"><span>{edition.line2}</span></span>{edition.line3 && <span className="he-line he-line-three"><span>{edition.line3}</span></span>}</h1></div>
     {production && !staticMode ? <><div className="he-object he-original-slot" aria-hidden="true"/><PerfectApplyHero sceneOnly typography="11" realistic /></> : <MaterialScene edition={edition} dark={dark} paused={paused} reveal={reveal} replay={replay} staticMode={staticMode} />}
-    <div className="he-caption"><p>{edition.tagline}</p><Link href={production ? "#konsultasi" : "/#konsultasi"} prefetch={false} onClick={event => { if (production && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.button === 0) { event.preventDefault(); navigateToSection("konsultasi"); } }}>Buat karaktermu <ArrowUpRight size={22} /></Link></div>
-    <div className="he-material-label"><span />{edition.id === 4 ? "VINYL, WITH A POINT OF VIEW." : "CUSTOM LIVERY · PRECISELY APPLIED."}</div>
+    <div className="he-caption">{edition.id !== 2 && <p>{edition.tagline}</p>}<Link className={edition.id === 2 ? "he-caption-btn" : undefined} href={production ? "#konsultasi" : "/#konsultasi"} prefetch={false} onClick={event => { if (production && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey && event.button === 0) { event.preventDefault(); navigateToSection("konsultasi"); } }}>Buat karaktermu <ArrowUpRight size={20} /></Link></div>
+    {edition.id !== 2 && <div className="he-material-label"><span />{edition.id === 4 ? "VINYL, WITH A POINT OF VIEW." : "CUSTOM LIVERY · PRECISELY APPLIED."}</div>}
     {edition.id === 5 && <button className="he-reveal-button" onPointerDown={() => { hold.current.completed = false; hold.current.timer = setTimeout(() => { hold.current.completed = true; setReveal(true); }, 600); }} onPointerUp={() => { clearTimeout(hold.current.timer); }} onPointerCancel={() => { clearTimeout(hold.current.timer); }} onPointerLeave={() => { clearTimeout(hold.current.timer); }} onClick={() => { if (hold.current.completed) { hold.current.completed = false; return; } setReveal(value => !value); }} aria-pressed={reveal}><span>{reveal ? "Tutup lapisan" : "Buka identitasnya"}</span><ArrowUpRight size={18} /></button>}
     <div className="he-bottom-note"><span>Decal motor. Wrapping mobil. Karakter kamu.</span><ArrowDown size={16} /></div>
     {!production && <aside className="he-switcher" aria-label="Kontrol mockup"><Link className="he-all-editions" href="/hero-editions" prefetch={false}>Semua opsi</Link><div className="he-switcher-links">{editions.map(item => <Link key={item.id} href={`/hero-editions/${item.id}`} prefetch={false} aria-current={item.id === edition.id ? "page" : undefined} aria-label={`${item.id}. ${item.name}`}>0{item.id}</Link>)}</div><span className="he-edition-name">{edition.name}</span><div className="he-motion-controls"><button onClick={() => setPaused(value => !value)} aria-label={paused ? "Lanjutkan animasi" : "Jeda animasi"} aria-pressed={paused}>{paused ? <Play size={14} /> : <Pause size={14} />}</button><button onClick={() => { setPaused(false); setReplay(value => value + 1); }} aria-label="Ulangi animasi"><RotateCcw size={14} /></button><button onClick={switchRendering} aria-pressed={staticMode}>{staticMode ? "Aktifkan 3D" : "Hemat"}</button><button onClick={() => setInfo(value => !value)} aria-expanded={info}>Info</button></div></aside>}

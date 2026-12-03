@@ -1,6 +1,6 @@
 ﻿import * as THREE from 'three';
 import {createHeroEnvironment} from './environment.js';
-import {createApply,direction,ease,INTRO_END,PASS_INTERVAL,PASS_DURATION,autoPassTime,heroScale,passCameraPullback} from './model.js';
+import {createApply,direction,ease,INTRO_END,PASS_INTERVAL,PASS_DURATION,PASS_REST,autoPassTime,heroScale,passCameraPullback} from './model.js';
 import {INTRO_FILM,THEMES,normalizeTheme} from './theme.js';
 import {applyCinematicCoating} from './cinematic-coating.js';
 import {drawSurfaceArt} from './surface-art.js';
@@ -30,12 +30,12 @@ let renderer,scene,camera,rig,model,ready=false,raf=0,start=0,previous=0,frames=
 let lastRendered=0,adaptiveRatio=Infinity,adaptiveFps=quality.fps;
 let idleTimer=0;
 let paused=false,pauseAt=0,pauseDuration=0,skipped=reduced||stage.dataset.skipRequested==='true',skipAt=0,typed=false,settled=false,opening=false,slowFrames=0;
-let selectedFinish='gloss',passStarted=null,passPausedTime=0,passPauseAt=0,lastChapter='',passOrigin=null,passRotation=null,lastHeroAge=0,autoAnchor=0,lastAutoCycle=-1;
+let selectedFinish='gloss',passStarted=null,passPausedTime=0,passPauseAt=0,lastChapter='',passOrigin=null,passRotation=null,lastHeroAge=0,autoAnchor=0,lastAutoCycle=-1,sweepMode=0;
 let theme=normalizeTheme(initialTheme);
 const pointer=new THREE.Vector2(),follow=new THREE.Vector2(),zero=new THREE.Vector2(),white=new THREE.Color(0xffffff),targetColor=new THREE.Color(THEMES[theme].film),currentThemeColor=targetColor.clone();
 const targetHousing=new THREE.Color(THEMES[theme].housing),targetLiner=new THREE.Color(THEMES[theme].liner),rimTint=new THREE.Color(),fillTint=new THREE.Color();
 const targetInk=new THREE.Color(THEMES[theme].ink),currentInk=targetInk.clone(),introFilm=new THREE.Color(INTRO_FILM);
-let targetRoughness=realistic?.24:.14,targetMetalness=realistic?0:.42;
+let targetRoughness=0.08,targetMetalness=0.28;
 const motionButton=stage.querySelector('#motion'),motionState=stage.querySelector('#motion-state');
 let detailCut=null,detailFinish=null,detailHeadline=null;
 const detailPoint=new THREE.Vector3();
@@ -172,24 +172,72 @@ function frame(now){
  model.filmMaterial.roughness=THREE.MathUtils.lerp(model.filmMaterial.roughness,targetRoughness,1-Math.exp(-5*dt));model.filmMaterial.metalness=THREE.MathUtils.lerp(model.filmMaterial.metalness,targetMetalness,1-Math.exp(-5*dt));if('clearcoat'in model.filmMaterial)model.filmMaterial.clearcoat=selectedFinish==='gloss'?1:selectedFinish==='satin'?.45:.08;
  lastHeroAge=idle;let sweep=p.sweep,park=ease((t-4.15)/1.25),press=p.press,returnProgress=1,wrinkles=1,passTime=null;
  if(passStarted!==null){const passNow=paused?passPauseAt:now;passTime=reduced?5.4:Math.max(0,(passNow-passStarted-passPausedTime)/1000);if(passTime>=PASS_DURATION){passStarted=null;passTime=null;stage.querySelector('#surface-state').textContent='A single, considered pass.';}}
- else if(!reduced&&t>=INTRO_END){passTime=autoPassTime(idle-autoAnchor);if(passTime!==null){const cycle=Math.floor((idle-autoAnchor-PASS_INTERVAL)/PASS_INTERVAL);if(cycle!==lastAutoCycle){lastAutoCycle=cycle;passOrigin=model.tool.position.clone();passRotation=model.tool.quaternion.clone();}}}
- if(passTime!==null){returnProgress=ease(passTime/.8);sweep=ease((passTime-.85)/3);park=ease((passTime-3.95)/1.05);press=ease((passTime-.35)/.5);wrinkles=ease(passTime/.6);}
- model.update(sweep,idle,quiet||realistic||quality.lean,park,press,wrinkles);
+ else if(!reduced&&t>=INTRO_END){passTime=autoPassTime(idle-autoAnchor);if(passTime!==null){const cycle=Math.floor((idle-autoAnchor-PASS_REST)/PASS_INTERVAL);if(cycle!==lastAutoCycle){lastAutoCycle=cycle;sweepMode=(sweepMode+1+Math.floor(Math.random()*2))%3;passOrigin=model.tool.position.clone();passRotation=model.tool.quaternion.clone();}}}
+ if(passTime!==null){
+  const moveTime=Math.max(0,passTime-0.8);
+  returnProgress=ease(moveTime/.65);
+  sweep=ease((moveTime-.65)/2.4);
+  park=ease((moveTime-3.1)/.7);
+  press=ease((moveTime-.25)/.4);
+  wrinkles=ease(moveTime/.5);
+ }
+ model.update(sweep,idle,quiet||realistic||quality.lean,park,press,wrinkles,t<INTRO_END?0:sweepMode);
  if(coatingFront)coatingFront.value=THREE.MathUtils.lerp(1.08,THREE.MathUtils.lerp(-.08,1.08,sweep),wrinkles);
  if(returnProgress<1&&passOrigin){const destination=model.tool.position.clone(),rotation=model.tool.quaternion.clone();model.tool.position.copy(passOrigin).lerp(destination,returnProgress);model.tool.position.z+=Math.sin(returnProgress*Math.PI)*.8;model.tool.quaternion.copy(passRotation).slerp(rotation,returnProgress);}
  const introFrustum=2*Math.tan(THREE.MathUtils.degToRad(camera.fov/2))*(mobile?7.3:4.35);
  const openingFit=Math.max(introFrustum*(width/viewportHeight)/5,introFrustum/3.25)*1.2;
  const finalScale=heroScale(finalAspect,mobile)*(compactHero?(mobile?.84:.69):1);
- const fit=THREE.MathUtils.lerp(openingFit,finalScale,p.open);
+ const fit=finalScale;
  const resting=quiet||realistic||quality.lean;
  const breathing=resting?0:Math.sin(idle*.55)*.025*ease(idle/1.4),turn=resting?0:Math.sin(idle*.27)*.016*ease(idle/1.4);
  const layoutX=compactHero&&!mobile?1.2*p.open:0;
  const layoutY=compactHero?(mobile?-.05:-.3)*p.open:0;
- rig.position.set(p.x+layoutX,p.y+layoutY+breathing,0);rig.rotation.set(p.rx+(quiet?0:follow.y*.04*p.open),p.ry+turn+(quiet?0:follow.x*.095*p.open),p.rz);rig.scale.setScalar(fit);
- camera.position.set(p.cameraX,p.cameraY,p.cameraZ*passCameraPullback(passTime));camera.lookAt(0,0,0);
+ const moveTime=passTime===null?0:Math.max(0,passTime-0.8);
+ const passMix=passTime===null?0:ease(moveTime/.65)*(1-ease((moveTime-3.1)/.7));
+ const shineP=passTime===null?null:Math.min(1,passTime/0.8);
+ const exitRaw=Math.max(0,Math.min(1,parseFloat(document.documentElement.style.getPropertyValue('--hero-exit-p')||'0')||0));
+ const exitEased=ease(Math.min(1,exitRaw/0.68));
+ const restX=THREE.MathUtils.lerp(p.x+layoutX,0,exitEased);
+ const restY=THREE.MathUtils.lerp(p.y+layoutY+breathing,0,exitEased);
+ const flipRotY=THREE.MathUtils.lerp(p.ry+turn+(quiet?0:follow.x*.095*p.open),p.ry+Math.PI,exitEased);
+ const flipRotX=THREE.MathUtils.lerp(p.rx+(quiet?0:follow.y*.04*p.open),0,exitEased);
+ const flipRotZ=THREE.MathUtils.lerp(p.rz,0,exitEased);
+ rig.position.set(restX,restY,0);
+ rig.rotation.set(flipRotX,flipRotY,flipRotZ);
+ rig.scale.setScalar(fit*(1+exitEased*2.2));
+ rig.updateMatrixWorld(true);
+ const restCam=new THREE.Vector3(
+  THREE.MathUtils.lerp(p.cameraX,0,exitEased),
+  THREE.MathUtils.lerp(p.cameraY,0,exitEased),
+  THREE.MathUtils.lerp(p.cameraZ,2.4,exitEased)
+ );
+ const restLook=new THREE.Vector3(0,0,0);
+ const introPovMix=t<INTRO_END?ease((t-0.6)/0.9)*(1-ease((t-4.0)/1.4)):0;
+ const povWeight=introPovMix*(1-exitEased);
+ if(povWeight>0.001){
+  const tp=model.tool.position;
+  const povCam=rig.localToWorld(new THREE.Vector3(tp.x+1.65,tp.y-0.12,tp.z+0.95));
+  const povLook=rig.localToWorld(new THREE.Vector3(tp.x-2.6,tp.y+0.28,0.04));
+  restCam.lerp(povCam,povWeight);
+  restLook.lerp(povLook,povWeight);
+ }
+ const targetFov=THREE.MathUtils.lerp(THREE.MathUtils.lerp(34,54,introPovMix),48,exitEased);
+ if(Math.abs(camera.fov-targetFov)>0.05){camera.fov=targetFov;camera.updateProjectionMatrix();}
+ camera.position.copy(restCam);
+ camera.lookAt(restLook);
  const {key,rim,cyan}=scene.userData.lights;rimTint.set(THEMES[theme].rim);fillTint.set(THEMES[theme].fill);rim.color.copy(white).lerp(rimTint,themeBlend);cyan.color.copy(white).lerp(fillTint,themeBlend);
  if(cinematic){const working=t<4.15||passTime!==null;cinematicKeyTarget.set(working?THREE.MathUtils.lerp(-4.5,4.5,sweep):3.5,working?1.2:4,4.5);key.position.lerp(cinematicKeyTarget,1-Math.exp(-5*dt));key.intensity=THREE.MathUtils.lerp(key.intensity,working?3.8:3.1,1-Math.exp(-5*dt));rim.position.set(-4,2.5,3);rim.intensity=2.6;}
- else if(realistic){key.position.set(-3.5,4.5,6);key.intensity=2.1;rim.intensity=.9;cyan.intensity=.55;}
+ else if(realistic){
+  if(shineP!==null&&shineP<1){
+   const pulse=Math.sin(shineP*Math.PI);
+   key.position.set(THREE.MathUtils.lerp(-5.5,5.5,shineP),3.8,6.2);
+   key.intensity=2.1+pulse*2.6;
+   rim.intensity=0.9+pulse*1.9;
+   cyan.intensity=0.55+pulse*0.9;
+  }else{
+   key.position.set(-3.5,4.5,6);key.intensity=2.1;rim.intensity=.9;cyan.intensity=.55;
+  }
+ }
  else if(!quiet){const sheen=Math.pow(Math.max(0,Math.sin(idle*Math.PI/5)),10);key.position.x=1+sheen*2.3;rim.intensity=2.4+sheen*.1;}
  if(t>3.25&&!opening){opening=true;body.classList.add('opening');}
  if(t>4.1&&!typed){typed=true;body.classList.add('type-visible');}
@@ -203,10 +251,11 @@ function frame(now){
  if(settled)updateDetailPreview(passTime===null?0:sweep);frames++;stage.dataset.phase=settled?'hero':t>3.25?'entrance':'intro';stage.dataset.frames=String(frames);stage.dataset.finish=selectedFinish;stage.dataset.pass=passTime===null?'rest':'applying';
  if(frames>20&&dt>1/adaptiveFps*1.4)slowFrames++;if(frames%90===0){const ratio=renderer.getPixelRatio();if(slowFrames>30){adaptiveRatio=Math.max(.65,ratio*.85);renderer.setPixelRatio(adaptiveRatio);stage.dataset.pixelRatio=String(adaptiveRatio);if(renderer.shadowMap.enabled){renderer.shadowMap.enabled=false;scene.userData.lights.key.castShadow=false;}if(adaptiveRatio<=.8)adaptiveFps=30;stage.dataset.adaptiveFps=String(adaptiveFps);}slowFrames=0;}
  const colorDelta=(a,b)=>Math.abs(a.r-b.r)+Math.abs(a.g-b.g)+Math.abs(a.b-b.b);
- const changes=follow.distanceToSquared(quiet?zero:pointer)>1e-7||colorDelta(currentThemeColor,targetColor)>.001||colorDelta(currentInk,targetInk)>.001||colorDelta(model.housing.color,targetHousing)>.001||colorDelta(model.liner.material.color,targetLiner)>.001||Math.abs(renderer.toneMappingExposure-THEMES[theme].exposure)>.001||Math.abs(model.filmMaterial.roughness-targetRoughness)>.001||Math.abs(model.filmMaterial.metalness-targetMetalness)>.001;
+ const changes=exitRaw>0.001||follow.distanceToSquared(quiet?zero:pointer)>1e-7||colorDelta(currentThemeColor,targetColor)>.001||colorDelta(currentInk,targetInk)>.001||colorDelta(model.housing.color,targetHousing)>.001||colorDelta(model.liner.material.color,targetLiner)>.001||Math.abs(renderer.toneMappingExposure-THEMES[theme].exposure)>.001||Math.abs(model.filmMaterial.roughness-targetRoughness)>.001||Math.abs(model.filmMaterial.metalness-targetMetalness)>.001;
  if(!quiet||changes){
   if((realistic||quality.lean)&&settled&&idle>1.5&&passTime===null&&!changes){
-   const nextPass=PASS_INTERVAL-((idle-autoAnchor)%PASS_INTERVAL);
+   const heroAge=idle-autoAnchor;
+   const nextPass=heroAge<PASS_REST?PASS_REST-heroAge:PASS_INTERVAL-((heroAge-PASS_REST)%PASS_INTERVAL);
    idleTimer=setTimeout(schedule,Math.max(16,nextPass*1000));
   }else schedule();
  }
@@ -219,6 +268,7 @@ function syncVisibility(){
  else{if(hiddenAt){const duration=now-hiddenAt;pauseDuration+=duration;if(passStarted!==null)passPausedTime+=duration;if(paused){pauseAt+=duration;if(passPauseAt)passPauseAt+=duration;}}hiddenAt=0;previous=now;schedule();}
 }
 listen(document,'visibilitychange',syncVisibility);
+listen(window,'scroll',()=>{if(visible&&!document.hidden)schedule();},{passive:true});
 visibilityObserver=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;syncVisibility();},{threshold:.01});visibilityObserver.observe(stage);
 void initialize();
 function dispose(){

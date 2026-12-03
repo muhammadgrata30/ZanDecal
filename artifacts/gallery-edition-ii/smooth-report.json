@@ -1,0 +1,37 @@
+[
+  {
+    "option": 1,
+    "early": 147,
+    "later": 458,
+    "modalLock": true,
+    "chapterJump": true
+  },
+  {
+    "option": 2,
+    "early": 117,
+    "later": 451,
+    "modalLock": true,
+    "chapterJump": true
+  },
+  {
+    "option": 3,
+    "early": 117,
+    "later": 451,
+    "modalLock": true,
+    "chapterJump": true
+  },
+  {
+    "option": 4,
+    "early": 115,
+    "later": 451,
+    "modalLock": true,
+    "chapterJump": true
+  },
+  {
+    "option": 5,
+    "early": 118,
+    "later": 451,
+    "modalLock": true,
+    "chapterJump": true
+  }
+]

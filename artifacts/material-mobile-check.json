@@ -1,0 +1,41 @@
+{
+  "generatedAt": "2026-11-04T10:08:54.677Z",
+  "scope": "Node CPU-only deformation benchmark on this computer; four sheets per update. Excludes WebGL, GPU, browser interaction and phone hardware. Not a mobile FPS result.",
+  "checkedVertices": 20470,
+  "legacyCpuMsPerFourSheets": 2.499,
+  "profiles": {
+    "desktop": {
+      "columns": 64,
+      "rows": 22,
+      "dpr": 1.5,
+      "fps": 60,
+      "shadows": true,
+      "environment": 128,
+      "portals": 7,
+      "verticesPerSheet": 1495,
+      "optimizedCpuMsPerFourSheets": 0.934
+    },
+    "mobile": {
+      "columns": 32,
+      "rows": 10,
+      "dpr": 1.25,
+      "fps": 30,
+      "shadows": false,
+      "environment": 64,
+      "portals": 5,
+      "verticesPerSheet": 363,
+      "optimizedCpuMsPerFourSheets": 0.286
+    },
+    "lite": {
+      "columns": 20,
+      "rows": 8,
+      "dpr": 1,
+      "fps": 30,
+      "shadows": false,
+      "environment": 32,
+      "portals": 4,
+      "verticesPerSheet": 189,
+      "optimizedCpuMsPerFourSheets": 0.127
+    }
+  }
+}

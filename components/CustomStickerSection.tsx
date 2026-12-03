@@ -7,12 +7,12 @@ import studio from "./StudioSections.module.css";
 import cinema from "./StickerCinema.module.css";
 import { HoverDetails } from "./HoverDetails";
 
-const STICKER_SERVICES = [
+export const STICKER_SERVICES = [
   {
     icon: Scissors,
     title: "Precision Die-Cut Decal",
     badge: "Vector Cutting CNC",
-    specCode: "TOLERANCE // Â±0.1MM",
+    specCode: "TOLERANCE // ±0.1MM",
     description:
       "Stiker potongan presisi tanpa background transparan. Sangat cocok untuk logo sponsor, tipografi custom, striping velg, dan nomor start balap.",
     gradient: "from-[#FF9A9E] to-[#A18CD1]",
@@ -66,7 +66,7 @@ const STICKER_SERVICES = [
   },
 ];
 
-export function CustomStickerSection() {
+export function CustomStickerSection({ services }: { services?: React.ReactNode } = {}) {
   return <section id="custom-sticker" className={`${studio.custom} ${cinema.section} editorial-custom`} aria-labelledby="sticker-title">
     <PinnedScrollScene className={cinema.scroll} distance={1.5}>
       <div className={cinema.scene}>
@@ -100,11 +100,11 @@ export function CustomStickerSection() {
       </div>
     </PinnedScrollScene>
     <div className={cinema.typeBand} aria-hidden="true"><span>YOUR STYLE.</span><span>YOUR <i>SIGNATURE.</i> ↗</span></div>
-    <div className="custom-services" id="sticker-services"><div className={studio.serviceIntro}><h2>Empat cara.<br/><em>Satu karakter.</em></h2><p>Pilih ruang ekspresimu. Kami kerjakan sampai ke detail terakhir.</p></div>
+    {services ?? <div className="custom-services" id="sticker-services"><div className={studio.serviceIntro}><h2>Empat cara.<br/><em>Satu karakter.</em></h2><p>Pilih ruang ekspresimu. Kami kerjakan sampai ke detail terakhir.</p></div>
       {STICKER_SERVICES.map((service,index)=><HoverDetails key={service.title} className="service-item motion-reveal" group="sticker-services">
         <summary><h3>{["Cutting Sticker","Custom Livery","Branding Armada","Full Wrap"][index]}</h3><ArrowUpRight size={18}/></summary>
         <div><p>{service.description}</p><ul>{service.points.map(point=><li key={point}>{point}</li>)}</ul><a className="editorial-link" href="#konsultasi">Konsultasikan kebutuhan ini <ArrowUpRight size={16}/></a></div>
       </HoverDetails>)}
-    </div>
+    </div>}
   </section>;
 }

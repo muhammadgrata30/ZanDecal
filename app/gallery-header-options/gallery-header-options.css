@@ -1,0 +1,60 @@
+.gh-root{min-height:100svh;background:var(--story-background);color:var(--story-ink);font-family:var(--font-chivo),Arial,sans-serif;padding-top:96px;padding-bottom:104px}
+.gh-wrap{max-width:1400px;margin:0 auto;padding:0 5%}
+.gh-back{display:inline-flex;align-items:center;gap:10px;padding:18px 0 10px;font:11px/1 var(--font-geist-mono),monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--story-muted)}
+.gh-back:hover{color:var(--story-ink)}
+
+/* Shared Toolbar Base */
+.gh-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:18px 0;border-top:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong)}
+.gh-tabs{display:flex;flex-wrap:wrap;gap:24px}
+.gh-tab{position:relative;background:none;border:0;padding:8px 0;font:600 13px/1 var(--font-chivo),Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--story-muted);cursor:pointer;transition:color .2s}
+.gh-tab[aria-pressed=true],.gh-tab:hover{color:var(--story-ink)}
+.gh-tab::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:#a18cd1;transform:scaleX(0);transform-origin:left;transition:transform .28s cubic-bezier(.16,1,.3,1)}
+.gh-tab[aria-pressed=true]::after{transform:scaleX(1)}
+.gh-tab sup{font:10px var(--font-geist-mono),monospace;margin-left:5px;color:#a18cd1}
+.gh-search{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border-strong);padding-bottom:6px}
+.gh-search input{background:transparent;border:0;outline:none;color:var(--story-ink);font:13px var(--font-chivo),Arial,sans-serif;width:230px}
+
+/* Opsi 1: Split-Char & Kinetic Ticker */
+.gh-1-head{padding:24px 0 32px}
+.gh-1-title{font:900 clamp(60px,12.5vw,185px)/.84 var(--font-archivo),Impact,sans-serif;letter-spacing:-.045em;text-transform:uppercase;margin:0;overflow:hidden;display:flex;flex-wrap:wrap}
+.gh-1-char{display:inline-block;will-change:transform}
+.gh-1-dot{color:#a18cd1}
+.gh-1-ticker-wrap{overflow:hidden;border-top:1px solid var(--border-strong);padding:11px 0;margin-top:26px}
+.gh-1-ticker{display:flex;white-space:nowrap;gap:42px;font:11px/1 var(--font-geist-mono),monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--story-muted);will-change:transform}
+
+/* Opsi 2: Swiss Masthead Scrub */
+.gh-2-head{padding:16px 0 28px}
+.gh-2-title{font:900 clamp(68px,15.5vw,230px)/.82 var(--font-archivo),Impact,sans-serif;letter-spacing:-.05em;text-transform:uppercase;margin:0;transform-origin:left center;will-change:transform}
+.gh-2-title em{font-family:var(--font-editorial),Georgia,serif;font-style:italic;font-weight:400;color:#a18cd1}
+.gh-2-grid{display:grid;grid-template-columns:1fr 2fr 1.2fr;border-top:1px solid var(--border-strong);border-bottom:1px solid var(--border-strong)}
+.gh-2-cell{padding:18px 20px;border-right:1px solid var(--border-strong);display:flex;align-items:center}
+.gh-2-cell:last-child{border-right:0}
+
+/* Opsi 3: Velocity Skew Editorial */
+.gh-3-head{padding:24px 0 36px;overflow:hidden}
+.gh-3-kicker{font:11px/1 var(--font-geist-mono),monospace;letter-spacing:.22em;text-transform:uppercase;color:#a18cd1;display:block;margin-bottom:14px}
+.gh-3-title{font:900 clamp(60px,13vw,190px)/.85 var(--font-archivo),Impact,sans-serif;letter-spacing:-.04em;text-transform:uppercase;margin:0;will-change:transform}
+.gh-3-subrow{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-top:18px}
+.gh-3-subrow p{font-size:15px;line-height:1.6;color:var(--story-muted);max-width:440px;margin:0}
+
+/* Opsi 4: Clip-Curtain & Animated Counter */
+.gh-4-head{padding:24px 0 34px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:32px}
+.gh-4-title{font:900 clamp(62px,13vw,190px)/.84 var(--font-archivo),Impact,sans-serif;letter-spacing:-.045em;text-transform:uppercase;margin:0;will-change:clip-path,transform}
+.gh-4-count{text-align:right}
+.gh-4-num{font:900 clamp(54px,7vw,105px)/.85 var(--font-archivo),Impact,sans-serif;color:#a18cd1;display:block}
+.gh-4-count span{font:11px var(--font-geist-mono),monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--story-muted)}
+
+/* Opsi 5: Dual Kinetic Track */
+.gh-5-head{padding:18px 0 28px;overflow:hidden;border-top:1px solid var(--border-strong)}
+.gh-5-track{display:flex;white-space:nowrap;gap:48px;will-change:transform}
+.gh-5-track-1{font:900 clamp(56px,10vw,145px)/.9 var(--font-archivo),Impact,sans-serif;letter-spacing:-.04em;text-transform:uppercase}
+.gh-5-track-2{font:italic 400 clamp(44px,7.5vw,108px)/.95 var(--font-editorial),Georgia,serif;color:#a18cd1;margin-top:4px}
+
+.gh-count-bar{padding:16px 0;font:11px/1 var(--font-geist-mono),monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--story-muted)}
+
+@media(max-width:900px){
+ .gh-2-grid{grid-template-columns:1fr}.gh-2-cell{border-right:0;border-bottom:1px solid var(--border-strong)}.gh-2-cell:last-child{border-bottom:0}
+ .gh-4-head{grid-template-columns:1fr}
+ .gh-4-count{text-align:left}
+ .gh-search input{width:100%}
+}

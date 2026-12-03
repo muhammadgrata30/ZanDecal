@@ -14,7 +14,9 @@ export function PortfolioAlbum({item,onClose}:{item:Portfolio;onClose:()=>void})
  useLayoutEffect(()=>{
   const node=dialog.current;if(!node)return;
   const focused=document.activeElement,overflow=document.body.style.overflow;document.body.style.overflow='hidden';node.showModal();
-  const tween=matchMedia('(prefers-reduced-motion: reduce)').matches?null:gsap.fromTo(node,{autoAlpha:0,y:28,scale:.98},{autoAlpha:1,y:0,scale:1,duration:.5,ease:'power3.out',clearProps:'transform,opacity,visibility'});
+  const tween=matchMedia('(prefers-reduced-motion: reduce)').matches?null:gsap.timeline()
+   .fromTo(node,{autoAlpha:0,y:44,scale:.92},{autoAlpha:1,y:0,scale:1,duration:.52,ease:'power3.out',clearProps:'transform,opacity,visibility'})
+   .fromTo(node.querySelectorAll('.archive-album-media, .archive-album-copy'),{autoAlpha:0,y:24},{autoAlpha:1,y:0,stagger:.08,duration:.45,ease:'power3.out',clearProps:'transform,opacity,visibility'},'-=.32');
   return()=>{tween?.kill();node.querySelectorAll('video').forEach(video=>video.pause());node.close();document.body.style.overflow=overflow;if(focused instanceof HTMLElement&&focused.isConnected)focused.focus();};
  },[]);
  useLayoutEffect(()=>{

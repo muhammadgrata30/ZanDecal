@@ -1,0 +1,98 @@
+.mp-handoff { --portal-ink: #17131e; --portal-accent: #a18cd1; }
+.mp-runway { position: relative; height: 194svh; background: var(--portal-ink); scroll-margin-top: 52px; }
+.mp-scene {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  overflow: clip;
+  isolation: isolate;
+  color: #f5f3ef;
+  background: radial-gradient(ellipse at 50% 49%, #292039, var(--portal-ink) 70%);
+}
+.mp-title {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2vw;
+  font: 800 clamp(2.15rem, 12vmin, 13rem)/.83 var(--font-footer-display), sans-serif;
+  letter-spacing: -.025em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.mp-title span:first-child { justify-self: end; }
+[data-portal="portal-o"] .mp-title { grid-template-columns: 1fr 11.4vmin 1fr; gap: .4vmin; }
+[data-portal="portal-o"] .mp-title span:last-child { grid-column: 3; }
+.mp-surface {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-items: center;
+  background: var(--story-background);
+  color: var(--story-ink);
+  clip-path: ellipse(4.1vmin 5.5vmin at 50% 50%);
+}
+.mp-surface .hm-decal-arrival { animation: none; }
+.mp-film { width: min(85vw, 1300px); margin-left: auto; transform-origin: 52% 53%; }
+.mp-film svg { display: block; width: 100%; height: auto; }
+.mp-material-title {
+  position: absolute;
+  left: 6%;
+  top: 15%;
+  z-index: 1;
+  font: 900 clamp(2.4rem, 6.2vw, 6.25rem)/.98 var(--font-footer-body), sans-serif;
+  letter-spacing: -.085em;
+  text-transform: uppercase;
+}
+.mp-edge {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 11.4vmin;
+  height: 14.2vmin;
+  translate: -50% -50%;
+  border: 1.6vmin solid #f5f3ef;
+  border-radius: 50%;
+  pointer-events: none;
+}
+[data-portal="die-cut"] .mp-edge {
+  width: 18vmin;
+  height: 34vmin;
+  rotate: 18deg;
+  border: 1px solid var(--portal-accent);
+  border-radius: 0;
+}
+[data-portal="lens"] .mp-edge {
+  left: 38%;
+  top: 48%;
+  width: 21vmin;
+  height: 6vmin;
+  border: 1px solid #8fd3f4;
+  box-shadow: 0 0 0 7px #8fd3f421, 0 0 0 15px #a18cd124;
+}
+[data-portal="registration"] .mp-edge,
+[data-portal="fold-map"] .mp-edge { border: 0; }
+.mp-register { position: absolute; inset: 30% 24%; }
+.mp-register i { position: absolute; width: 6vmin; aspect-ratio: 1; border: 2px solid #8fd3f4; }
+.mp-register i:nth-child(1) { inset: 0 auto auto 0; border-right: 0; border-bottom: 0; }
+.mp-register i:nth-child(2) { inset: 0 0 auto auto; border-left: 0; border-bottom: 0; }
+.mp-register i:nth-child(3) { inset: auto auto 0 0; border-right: 0; border-top: 0; }
+.mp-register i:nth-child(4) { inset: auto 0 0 auto; border-left: 0; border-top: 0; }
+.mp-fold-lines { position: absolute; inset: 25% 19%; }
+.mp-fold-lines i { position: absolute; inset: 50% 0 auto; height: 1px; background: var(--portal-accent); }
+.mp-fold-lines i:nth-child(1) { rotate: 28deg; }
+.mp-fold-lines i:nth-child(2) { rotate: -19deg; }
+.mp-fold-lines i:nth-child(3) { rotate: 8deg; }
+[data-portal="die-cut"] .mp-surface { clip-path: polygon(49% 39%,54% 41%,52% 61%,47% 59%); }
+[data-portal="registration"] .mp-surface { clip-path: polygon(38% 44%,61% 44%,61% 56%,38% 56%); }
+[data-portal="lens"] .mp-surface { clip-path: ellipse(10vmin 2.6vmin at 38% 48%); }
+[data-portal="fold-map"] .mp-surface { clip-path: polygon(42% 49%,49% 45%,60% 48%,51% 55%); }
+@media (max-width: 760px) {
+  .mp-runway { height: 175svh; }
+  .mp-film { width: 105%; margin-right: -12%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mp-runway { height: 0; }
+  .mp-scene { display: none; }
+}

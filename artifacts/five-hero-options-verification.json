@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "desktop": {
+      "heading": "MAKE IT YOUR OWN.",
+      "canvas": 1433,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 5
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 183.859375,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 390.125,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS"
+  },
+  {
+    "id": 2,
+    "desktop": {
+      "heading": "CUT DIFFERENT. STAND OUT.",
+      "canvas": 1218,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 4
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 183.859375,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 390.125,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS"
+  },
+  {
+    "id": 3,
+    "desktop": {
+      "heading": "ONE LAYER. ALL YOU.",
+      "canvas": 1218,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 4
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 183.859375,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 390.125,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS"
+  },
+  {
+    "id": 4,
+    "desktop": {
+      "heading": "DESIGNED TO STAND OUT.",
+      "canvas": 1218,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 7
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 183.859375,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 390.125,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS"
+  },
+  {
+    "id": 5,
+    "desktop": {
+      "heading": "YOUR SURFACE. YOUR WORLD.",
+      "canvas": 1433,
+      "fallback": true,
+      "nav": 1,
+      "art": "1",
+      "running": 4
+    },
+    "mobile": {
+      "width": 390,
+      "scrollWidth": 390,
+      "fallback": true,
+      "heading": {
+        "x": 23.390625,
+        "y": 206.265625,
+        "width": 343.1875,
+        "height": 169.46875,
+        "top": 206.265625,
+        "right": 366.578125,
+        "bottom": 375.734375,
+        "left": 23.390625
+      }
+    },
+    "zoom": "PASS"
+  }
+]

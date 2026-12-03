@@ -1,0 +1,1 @@
+{"name":"zan-livery-mockup","private":true,"scripts":{"dev":"next dev --webpack -p 3015"},"dependencies":{"next":"16.4.3","react":"19.3.0","react-dom":"19.3.0","three":"^0.186.1","@react-three/fiber":"^9.8.2","@react-three/drei":"^10.7.9","lucide-react":"^1.63.0"}}

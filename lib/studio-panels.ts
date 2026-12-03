@@ -1,8 +1,7 @@
 import type {StudioVehicle} from '../components/vehiclePaint';
 export type Panel = {id:string;label:string;group:string;axis:'x'|'y'|'z';sign:1|-1;point:[number,number,number];width:number;height:number;camera:string;radius:number};
 const panel=(id:string,label:string,group:string,axis:Panel['axis'],sign:1|-1,point:Panel['point'],width:number,height:number,camera:string,radius=.16):Panel=>({id,label,group,axis,sign,point,width,height,camera,radius});
-export const VEHICLE_PANELS:Record<StudioVehicle,Panel[]>={
- car:[
+const CAR_PANELS:Panel[]=[
   panel('hood','Kap mesin','Atas','y',1,[1.18,.9,0],.8,.65,'hood',.22),
   panel('roof','Atap','Atas','y',1,[-.45,1.32,0],.85,.65,'top',.2),
   panel('trunk','Bagasi','Atas','y',1,[-1.86,1.0,0],.45,.4,'rear-top',.2),
@@ -16,8 +15,8 @@ export const VEHICLE_PANELS:Record<StudioVehicle,Panel[]>={
   ];}),
   panel('front-bumper','Bumper depan','Depan / belakang','x',1,[2.05,.46,.4],.42,.2,'front',.15),
   panel('rear-bumper','Bumper belakang','Depan / belakang','x',-1,[-2.05,.46,.4],.42,.2,'rear',.15),
- ],
- ducati:[
+];
+const BIKE_PANELS:Panel[]=[
   panel('tank-top','Atas tangki','Tangki','y',1,[.05,1.96,0],.48,.36,'tank-top',.15),
   panel('tank-left','Tangki kiri','Tangki','z',1,[.05,1.73,.43],.55,.25,'side',.16),
   panel('tank-right','Tangki kanan','Tangki','z',-1,[.05,1.73,-.43],.55,.25,'right',.16),
@@ -30,6 +29,9 @@ export const VEHICLE_PANELS:Record<StudioVehicle,Panel[]>={
   panel('front-fender','Spakbor depan','Depan','y',1,[1.53,1.25,0],.28,.3,'fender',.2),
   panel('belly-left','Under cowl kiri','Panel bodi','z',1,[.3,.48,.3],.3,.16,'side',.2),
   panel('belly-right','Under cowl kanan','Panel bodi','z',-1,[.3,.48,-.3],.3,.16,'right',.2),
- ],
+];
+export const VEHICLE_PANELS:Record<StudioVehicle,Panel[]>={
+ car:CAR_PANELS,
+ ducati:BIKE_PANELS,
 };
 export function findPanel(vehicle:StudioVehicle,id?:string){return VEHICLE_PANELS[vehicle].find(p=>p.id===id)||VEHICLE_PANELS[vehicle][vehicle==='car'?3:1];}

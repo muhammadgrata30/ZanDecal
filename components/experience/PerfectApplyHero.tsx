@@ -36,7 +36,8 @@ export function PerfectApplyHero({ typography, artwork, realistic = false, backd
     const element=root.current;
     if(!element)return;
     // Section arrivals must never lock the page behind a fresh intro.
-    if(location.hash && location.hash !== '#beranda'){
+    const returnSection = sessionStorage.getItem('zan-return-section');
+    if((location.hash && location.hash !== '#beranda') || (returnSection && returnSection !== 'beranda')){
       element.dataset.skipRequested='true';
       element.classList.add('opening','type-visible','settled');
     }

@@ -1,0 +1,101 @@
+/* Isolated visual study: every component, control and content source is production's. */
+@font-face{font-family:ZanStudySerif;src:url('/fonts/instrument-serif-0.ttf') format('truetype');font-display:swap;font-weight:400}
+.lando-mockup{--study-paper:#f3f2ed;--study-ink:#17141d;--study-accent:#a18cd1;--font-editorial:ZanStudySerif,Georgia,serif;--font-display:var(--font-chivo);background:var(--study-paper)}
+.lando-mockup .atelier-site{--font-editorial:ZanStudySerif,Georgia,serif;--font-display:var(--font-chivo)}
+.lando-mockup :is(section,footer){scroll-margin-top:90px}
+.lando-mockup .racing-nav{padding:20px 3%;border-bottom:1px solid #a18cd14d;backdrop-filter:blur(18px)}
+.lando-mockup .racing-brand img{width:104px}
+.lando-mockup .racing-consult{background:#a18cd1;color:#17141d;border-radius:3px;padding:15px 22px}
+.lando-mockup .racing-theme{border:0}
+.lando-mockup :is(a,button){transition:background-color .25s,color .25s,border-color .25s}
+.lando-mockup :is(a,button):focus-visible{outline:2px solid #8fd3f4;outline-offset:5px}
+/* The same real-time vinyl/squeegee hero, now framed as a central exhibit. */
+.lando-mockup .apply-home .perfect-apply[data-typography="11"]{min-height:820px;height:100svh;max-height:1400px;--apex-cyan:#8fd3f4;--apex-lavender:#a18cd1}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type{inset:125px 3% auto;display:block;width:94%;max-width:none;pointer-events:none}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type h1{display:grid;grid-template-columns:1fr 1fr;gap:0 15px;width:100%;max-width:none;font-size:clamp(100px,16vw,260px);line-height:.77;letter-spacing:-.085em}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type .title-line{position:relative;display:block;margin:0;max-width:none;line-height:.85;font-size:inherit;text-align:left;transform:none}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type .line-one{grid-column:1/-1;font-size:.48em;margin-bottom:20px;font-family:ZanStudySerif,Georgia,serif;font-weight:400;letter-spacing:-.035em}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type .line-two{grid-column:1;z-index:1}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type .line-three{grid-column:2;align-self:end;text-align:right;color:#a18cd1;-webkit-text-stroke:0}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type .line-three .title-word{justify-content:flex-end}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type .line-three .glyph{color:#a18cd1;-webkit-text-stroke:0}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-support{position:absolute;top:calc(min(100svh,1400px) - 250px);left:0;pointer-events:auto}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-cta{font-size:17px;gap:65px;padding:18px 0;border-bottom:1px solid currentColor}
+.lando-mockup .apex-livery-bands{opacity:.13}
+.lando-mockup .apex-livery-art{transform:rotate(22deg) scale(1.4)}
+.lando-mockup .hero-brand-imprint{opacity:.035}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] #apply-canvas{z-index:3}
+.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type{z-index:5}
+/* Material: large object on the left, a quiet swatch rail on the right. */
+.lando-mockup .hm-material{background:var(--study-paper);color:var(--study-ink)}
+.lando-mockup .hm-explorer-layout{grid-template-columns:minmax(0,1fr) 250px;gap:0;border-block:1px solid #a18cd155}
+.lando-mockup .hm-image-stage{min-height:740px;background:#e8e3f0}
+.lando-mockup .hm-flat-heading{top:45px;left:4%;right:4%;z-index:2}
+.lando-mockup .hm-flat-heading h2{font-family:var(--font-chivo),sans-serif;font-weight:700;font-size:clamp(70px,10vw,165px);line-height:.85;letter-spacing:-.075em}
+.lando-mockup .hm-flat-heading h2>span:last-child{font-family:ZanStudySerif,Georgia,serif;font-weight:400;letter-spacing:-.04em;margin-left:25%}
+.lando-mockup .hm-choices{background:var(--study-paper);padding:45px 24px;border-left:1px solid #a18cd155}
+.lando-mockup .hm-collection{padding:110px 4%;gap:9%;grid-template-columns:1.1fr 1fr}
+.lando-mockup .hm-material-list h2{font-family:var(--font-chivo),sans-serif;font-size:clamp(60px,7.5vw,120px);line-height:.88;letter-spacing:-.075em;font-weight:700;margin-bottom:28px}
+.lando-mockup .hm-material-list h2 em{font-family:ZanStudySerif,Georgia,serif!important;font-weight:400!important}
+.lando-mockup .hm-material-list>button{padding:24px 0;border-bottom:1px solid #a18cd155}
+.lando-mockup .hm-material-list>button[aria-pressed=true]{color:#73559c}
+.lando-mockup .hm-specification{background:#e5e0ed;border:0;align-self:start;padding:42px}
+.lando-mockup .hm-spec-sheet h3{font-size:46px;letter-spacing:-.055em;font-family:var(--font-chivo),sans-serif;font-weight:700}
+/* Studio: retain the complete 3D rig and controls in a new exhibition layout. */
+.lando-mockup .motor-studio{padding:95px 3% 45px;background:var(--study-paper)}
+.lando-mockup .motor-studio-heading{margin-bottom:50px}
+.lando-mockup .motor-studio-heading h2{font-family:var(--font-chivo),sans-serif!important;font-weight:700;font-size:clamp(70px,10vw,160px);line-height:.88;letter-spacing:-.075em;max-width:none}
+.lando-mockup .motor-studio-heading h2>span{font-family:ZanStudySerif,Georgia,serif;font-weight:400;margin-left:18vw;color:#8464ac}
+.lando-mockup .motor-workspace{grid-template-columns:minmax(0,1fr) 300px;border:1px solid #a18cd155}
+.lando-mockup .motor-canvas{height:min(65vw,700px)}
+.lando-mockup .motor-settings{padding:30px 24px;border-left:1px solid #a18cd155}
+.lando-mockup .motor-settings legend strong{font-family:ZanStudySerif,Georgia,serif!important;font-weight:400!important;font-size:36px}
+.lando-mockup .motor-palette button{border-radius:50%;height:35px;width:35px}
+.lando-mockup .motor-vehicle-select button,.lando-mockup .motor-finishes button{font-size:12px}
+.lando-mockup .motor-view-buttons{border-radius:3px}
+/* Custom graphics retain their existing scene and service disclosures. */
+.lando-mockup .editorial-custom{background:#19161f;color:#f3f2ed}
+.lando-mockup #sticker-title{font-family:var(--font-chivo),sans-serif;font-weight:700;letter-spacing:-.075em;font-size:clamp(95px,13vw,210px);line-height:.8}
+.lando-mockup #sticker-title>span:first-child{font-family:ZanStudySerif,Georgia,serif;font-weight:400;color:#bda5dd}
+.lando-mockup .custom-services{padding:95px 5%;background:#19161f;color:#f3f2ed}
+.lando-mockup .custom-services h2{font-size:clamp(65px,7vw,110px);line-height:.9;letter-spacing:-.065em}
+.lando-mockup .custom-services h2 em{font-family:ZanStudySerif,Georgia,serif!important;font-weight:400!important;color:#bda5dd}
+.lando-mockup .custom-services .service-item{border-color:#bda5dd55}
+.lando-mockup .custom-services summary h3{font-family:var(--font-chivo),sans-serif;font-size:clamp(30px,4vw,58px);font-weight:600;letter-spacing:-.06em}
+/* Hall-of-fame rhythm, built from the current portfolio and filters. */
+.lando-mockup .editorial-gallery{--paper:#19161f;--ink:#f3f2ed;--muted:#b9b2c6;--accent:#bda5dd;--cyan:#8fd3f4;background:#19161f;color:#f3f2ed}
+.lando-mockup .editorial-gallery [class*="collection"]{padding:100px 4% 80px}
+.lando-mockup .editorial-gallery [class*="archiveHeader"] h2{font-family:var(--font-chivo),sans-serif;font-weight:700;letter-spacing:-.07em}
+.lando-mockup .editorial-gallery [class*="archiveHeader"] h2 em{font-family:ZanStudySerif,Georgia,serif!important;font-weight:400!important;color:#bda5dd}
+.lando-mockup .editorial-gallery [class*="grid"]{grid-template-columns:repeat(3,minmax(0,1fr));gap:65px 28px}
+.lando-mockup .editorial-gallery [class*="project"]:nth-child(n){grid-column:auto;margin:0}
+.lando-mockup .editorial-gallery [class*="project"]:nth-child(3n+2){margin-top:110px}
+.lando-mockup .editorial-gallery [class*="project"] [class*="image"]{aspect-ratio:1/1;background:#302a3a;border-radius:3px}
+.lando-mockup .editorial-gallery [class*="toolbar"]{border-color:#bda5dd55}
+.lando-mockup .editorial-gallery [class*="toolbar"] button[aria-pressed=true]{background:#bda5dd;color:#19161f}
+/* Existing process, brief and FAQ, restyled without changing their behavior. */
+.lando-mockup #cara-order{background:#c2aedf;color:#19161f}
+.lando-mockup #order-title{font-family:var(--font-chivo),sans-serif;font-weight:700;letter-spacing:-.075em}
+.lando-mockup #order-title>span+span{font-family:ZanStudySerif,Georgia,serif;font-weight:400;-webkit-text-stroke:0;color:#19161f}
+.lando-mockup #order-stations{display:grid;grid-template-columns:1fr 1fr;gap:40px 70px;padding:65px 5% 100px}
+.lando-mockup #order-stations>article{border-top:1px solid #19161f55;display:block;padding:28px 0}
+.lando-mockup #order-stations h3{font-family:var(--font-chivo),sans-serif;font-size:clamp(30px,4vw,60px);font-weight:700;letter-spacing:-.055em}
+.lando-mockup #order-stations h4{margin-top:20px}
+.lando-mockup #konsultasi{background:var(--study-paper);color:var(--study-ink)}
+.lando-mockup #manifesto-title{font-family:var(--font-chivo),sans-serif;font-size:clamp(70px,8vw,130px);font-weight:700;letter-spacing:-.075em;line-height:.87}
+.lando-mockup #manifesto-title em{font-family:ZanStudySerif,Georgia,serif!important;font-weight:400!important;color:#8464ac}
+.lando-mockup #konsultasi [class*="paper"]{border-radius:0;box-shadow:none}
+.lando-mockup #konsultasi form input,.lando-mockup #konsultasi form select,.lando-mockup #konsultasi form textarea{border-radius:0;font-size:16px}
+.lando-mockup .cutclose-footer{background:#19161f;color:#c2aedf;padding-top:45px}
+.lando-mockup .cutclose-invitation h2{font-family:ZanStudySerif,Georgia,serif;font-size:clamp(85px,13vw,210px);font-weight:400;line-height:.85;letter-spacing:-.045em;max-width:1050px}
+.lando-mockup .cutclose-round{background:#c2aedf;color:#19161f;border-color:#c2aedf}
+.lando-mockup .cutclose-art{opacity:.2}
+.lando-mockup .cutclose-columns,.lando-mockup .cutclose-base{border-color:#c2aedf44}
+.lando-mockup .cutclose-wordmark{font-family:var(--font-chivo),sans-serif;font-weight:700;letter-spacing:-.055em;font-size:16.5vw}
+html.dark .lando-mockup{--study-paper:#19161f;--study-ink:#f3f2ed}
+html.dark .lando-mockup .hm-image-stage{background:#272032}
+html.dark .lando-mockup .hm-specification{background:#30273d}
+html.dark .lando-mockup .hm-material-list>button[aria-pressed=true]{color:#c2aedf}
+@media(min-width:1100px){.lando-mockup .motor-workspace{grid-template-columns:300px minmax(0,1fr)}.lando-mockup .motor-preview{grid-column:2;grid-row:1}.lando-mockup .motor-settings{grid-column:1;grid-row:1;border-left:0;border-right:1px solid #a18cd155}}
+@media(max-width:760px){.lando-mockup .racing-nav{padding:14px 5%}.lando-mockup .apply-home .perfect-apply[data-typography="11"]{min-height:700px}.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type{inset:145px 5% auto;width:90%}.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type h1{font-size:19vw;display:block;line-height:.86}.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type .line-one{margin-bottom:14px}.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-type .line-three{text-align:right;margin-top:8px}.lando-mockup .apply-home .perfect-apply[data-typography="11"] .hero-support{top:calc(100svh - 255px)}.lando-mockup .hm-explorer-layout{grid-template-columns:1fr}.lando-mockup .hm-image-stage{min-height:580px}.lando-mockup .hm-choices{border-left:0;padding:28px 5%}.lando-mockup .hm-collection{grid-template-columns:1fr;padding:65px 5%;gap:35px}.lando-mockup .hm-specification{padding:28px}.lando-mockup .motor-studio{padding:65px 5% 30px}.lando-mockup .motor-studio-heading h2{font-size:15vw}.lando-mockup .motor-workspace{grid-template-columns:1fr}.lando-mockup .motor-canvas{height:440px}.lando-mockup .motor-settings{border-left:0}.lando-mockup .editorial-gallery [class*="grid"]{grid-template-columns:1fr 1fr;gap:35px 15px}.lando-mockup .editorial-gallery [class*="project"]:nth-child(n){margin:0}.lando-mockup .editorial-gallery [class*="project"]:nth-child(2n){margin-top:45px}.lando-mockup #order-stations{grid-template-columns:1fr;gap:12px;padding:40px 5% 65px}.lando-mockup #manifesto-title{font-size:17vw}.lando-mockup .cutclose-invitation h2{font-size:17vw}}
+@media(prefers-reduced-motion:reduce){.lando-mockup *{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
