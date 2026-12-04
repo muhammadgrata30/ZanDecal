@@ -20,7 +20,7 @@ export function HeroUpgradeStage({ option }: { option: string }) {
     let disposed = false;
     let cleanup: (() => void) | undefined;
 
-    async function mountGsap() {
+    async function mountGsap(stageEl: HTMLDivElement) {
       const [{ gsap }] = await Promise.all([import("gsap")]);
       if (disposed) return;
 
@@ -28,17 +28,17 @@ export function HeroUpgradeStage({ option }: { option: string }) {
         const mm = gsap.matchMedia();
         mm.add("(prefers-reduced-motion: no-preference)", () => {
           gsap.fromTo(
-            stage.querySelectorAll("h1, .hu-cta"),
+            stageEl.querySelectorAll("h1, .hu-cta"),
             { y: 32, opacity: 0 },
             { y: 0, opacity: 1, stagger: 0.1, duration: 0.85, ease: "power3.out" }
           );
         });
-      }, stage);
+      }, stageEl);
 
       cleanup = () => ctx.revert();
     }
 
-    void mountGsap().catch(() => {});
+    void mountGsap(stage).catch(() => {});
     return () => {
       disposed = true;
       cleanup?.();

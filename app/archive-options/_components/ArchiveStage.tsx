@@ -47,7 +47,7 @@ export function ArchiveStage({ option }: { option: string }) {
     let disposed = false;
     let cleanup: (() => void) | undefined;
 
-    async function mountGsap() {
+    async function mountGsap(rootEl: HTMLDivElement) {
       const [{ gsap }, { ScrollTrigger }] = await Promise.all([
         import("gsap"),
         import("gsap/ScrollTrigger"),
@@ -80,7 +80,7 @@ export function ArchiveStage({ option }: { option: string }) {
               },
             });
           } else if (option === "2") {
-            root.querySelectorAll<HTMLElement>(".ar-split-row").forEach((row, idx) => {
+            rootEl.querySelectorAll<HTMLElement>(".ar-split-row").forEach((row, idx) => {
               ScrollTrigger.create({
                 trigger: row,
                 start: "top 58%",
@@ -90,7 +90,7 @@ export function ArchiveStage({ option }: { option: string }) {
               });
             });
           } else if (option === "3") {
-            root.querySelectorAll<HTMLElement>(".ar-mono-plate").forEach((plate) => {
+            rootEl.querySelectorAll<HTMLElement>(".ar-mono-plate").forEach((plate) => {
               gsap.fromTo(
                 plate,
                 { scale: 0.94, opacity: 0.4, y: 40 },
@@ -104,7 +104,7 @@ export function ArchiveStage({ option }: { option: string }) {
               );
             });
           } else if (option === "4") {
-            const cols = root.querySelectorAll<HTMLElement>(".ar-sheet-col");
+            const cols = rootEl.querySelectorAll<HTMLElement>(".ar-sheet-col");
             const speeds = [-36, 48, -28];
             cols.forEach((col, i) => {
               gsap.fromTo(
@@ -113,12 +113,12 @@ export function ArchiveStage({ option }: { option: string }) {
                 {
                   y: speeds[i % 3],
                   ease: "none",
-                  scrollTrigger: { trigger: root, start: "top top", end: "bottom bottom", scrub: 0.7 },
+                  scrollTrigger: { trigger: rootEl, start: "top top", end: "bottom bottom", scrub: 0.7 },
                 }
               );
             });
           } else if (option === "5") {
-            const rows = root.querySelectorAll<HTMLElement>(".ar-type-row");
+            const rows = rootEl.querySelectorAll<HTMLElement>(".ar-type-row");
             gsap.fromTo(
               rows,
               { y: 36, opacity: 0 },
@@ -128,17 +128,17 @@ export function ArchiveStage({ option }: { option: string }) {
                 stagger: 0.07,
                 duration: 0.7,
                 ease: "power3.out",
-                scrollTrigger: { trigger: root, start: "top 80%", once: true },
+                scrollTrigger: { trigger: rootEl, start: "top 80%", once: true },
               }
             );
           }
         });
-      }, root);
+      }, rootEl);
 
       cleanup = () => ctx.revert();
     }
 
-    void mountGsap().catch((err) => console.warn("Archive GSAP init failed", err));
+    void mountGsap(root).catch((err) => console.warn("Archive GSAP init failed", err));
     return () => {
       disposed = true;
       cleanup?.();

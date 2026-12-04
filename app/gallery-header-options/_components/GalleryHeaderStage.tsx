@@ -47,7 +47,7 @@ export function GalleryHeaderStage({ option }: { option: string }) {
     let disposed = false;
     let cleanup: (() => void) | undefined;
 
-    async function mountGsap() {
+    async function mountGsap(rootEl: HTMLDivElement) {
       const [{ gsap }, { ScrollTrigger }] = await Promise.all([
         import("gsap"),
         import("gsap/ScrollTrigger"),
@@ -59,8 +59,8 @@ export function GalleryHeaderStage({ option }: { option: string }) {
         const mm = gsap.matchMedia();
         mm.add("(prefers-reduced-motion: no-preference)", () => {
           if (option === "1") {
-            const chars = root.querySelectorAll(".gh-1-char");
-            const ticker = root.querySelector(".gh-1-ticker");
+            const chars = rootEl.querySelectorAll(".gh-1-char");
+            const ticker = rootEl.querySelector(".gh-1-ticker");
             gsap.fromTo(
               chars,
               { yPercent: 115, opacity: 0 },
@@ -70,22 +70,22 @@ export function GalleryHeaderStage({ option }: { option: string }) {
               gsap.to(ticker, { xPercent: -50, duration: 22, ease: "none", repeat: -1 });
             }
           } else if (option === "2") {
-            const title = root.querySelector(".gh-2-title");
+            const title = rootEl.querySelector(".gh-2-title");
             if (title) {
               gsap.fromTo(title, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: "power3.out" });
               gsap.to(title, {
                 scale: 0.72,
                 y: -14,
                 ease: "none",
-                scrollTrigger: { trigger: root, start: "top top", end: "+=340", scrub: 0.6 },
+                scrollTrigger: { trigger: rootEl, start: "top top", end: "+=340", scrub: 0.6 },
               });
             }
           } else if (option === "3") {
-            const title = root.querySelector(".gh-3-title");
+            const title = rootEl.querySelector(".gh-3-title");
             if (title) {
               gsap.fromTo(title, { x: -48, opacity: 0 }, { x: 0, opacity: 1, duration: 0.85, ease: "power3.out" });
               ScrollTrigger.create({
-                trigger: root,
+                trigger: rootEl,
                 start: "top top",
                 end: "bottom bottom",
                 onUpdate: (self) => {
@@ -95,8 +95,8 @@ export function GalleryHeaderStage({ option }: { option: string }) {
               });
             }
           } else if (option === "4") {
-            const title = root.querySelector(".gh-4-title");
-            const num = root.querySelector(".gh-4-num");
+            const title = rootEl.querySelector(".gh-4-title");
+            const num = rootEl.querySelector(".gh-4-num");
             if (title) {
               gsap.fromTo(
                 title,
@@ -108,14 +108,14 @@ export function GalleryHeaderStage({ option }: { option: string }) {
               gsap.fromTo(num, { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" });
             }
           } else if (option === "5") {
-            const t1 = root.querySelector(".gh-5-track-1");
-            const t2 = root.querySelector(".gh-5-track-2");
+            const t1 = rootEl.querySelector(".gh-5-track-1");
+            const t2 = rootEl.querySelector(".gh-5-track-2");
             if (t1) gsap.to(t1, { xPercent: -50, duration: 24, ease: "none", repeat: -1 });
             if (t2) gsap.fromTo(t2, { xPercent: -50 }, { xPercent: 0, duration: 28, ease: "none", repeat: -1 });
           }
 
           // Catalog rows stagger
-          const rows = root.querySelectorAll(".archive-kinetic-row");
+          const rows = rootEl.querySelectorAll(".archive-kinetic-row");
           if (rows.length) {
             gsap.fromTo(
               rows,
@@ -131,12 +131,12 @@ export function GalleryHeaderStage({ option }: { option: string }) {
             );
           }
         });
-      }, root);
+      }, rootEl);
 
       cleanup = () => ctx.revert();
     }
 
-    void mountGsap().catch((err) => console.warn("Gallery header GSAP failed", err));
+    void mountGsap(root).catch((err) => console.warn("Gallery header GSAP failed", err));
     return () => {
       disposed = true;
       cleanup?.();
